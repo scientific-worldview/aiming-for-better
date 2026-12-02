@@ -13,7 +13,7 @@ tags: [Democracy, Rational, Power, Evidence, Biases, Tribalism, Consensus, Human
 
 ### Overview: Democracy
 
-[Democracy]({{ "/case-studies/politics/democracy/" | relative_url }}), defined broadly as a system of government by the whole population or all the eligible members of a state, typically through elected representatives, is widely considered the most legitimate and desirable form of governance in the modern world. Its prevailing [narrative]({{ "/case-studies/narratives/" | relative_url }}) champions [*individual liberty]({{ "/case-studies/law/pragmatic/liberty/" | relative_url }}), popular sovereignty, equality, and the peaceful transfer of power*. It promises a government **"of the people, by the people, for the people"**, inherently responsive to citizen needs and less prone to tyranny than authoritarian alternatives.
+[Democracy]({{ "/case-studies/politics/democracy/" | relative_url }}), defined broadly as a system of government by the whole population or all the eligible members of a state, typically through elected representatives, is widely considered the most legitimate and desirable form of governance in the modern world. Its prevailing [narrative]({{ "/case-studies/narratives/" | relative_url }}) champions [individual liberty]({{ "/case-studies/law/pragmatic/liberty/" | relative_url }}), popular sovereignty, equality, and the peaceful transfer of power. It promises a government **"of the people, by the people, for the people"**, inherently responsive to citizen needs and less prone to tyranny than authoritarian alternatives.
 
 ![The Least Bad System?]({{ "/assets/images/casestudies/politics/least-bad.webp" | relative_url }})
 

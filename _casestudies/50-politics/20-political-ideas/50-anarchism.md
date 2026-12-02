@@ -14,7 +14,7 @@ tags: [Power, Authority, Cooperation, Psychology, Coercion, Enforcement, Human N
 
 Anarchism, at its core, is a political philosophy that advocates for the abolition of all involuntary, [coercive]({{ "/glossary/" | relative_url }}#coercion) forms of hierarchy and [authority]({{ "/glossary/" | relative_url }}#authority), particularly the state. Its adherents envision societies organized through voluntary association, mutual aid, and self-governance, *believing that human beings are capable of creating order without the imposition of rulers*. The prevailing [narrative]({{ "/case-studies/narratives/" | relative_url }}) of anarchism is one of ultimate [freedom]({{ "/case-studies/law/pragmatic/liberty/" | relative_url }}), individual [autonomy]({{ "/glossary/" | relative_url }}#autonomy), and a rejection of the [corruption]({{ "/case-studies/politics/bureaucratic-machine/corruption/" | relative_url }}) and [oppression]({{ "/glossary/" | relative_url }}#oppression) inherent in all forms of state [power]({{ "/case-studies/politics/governance/power/" | relative_url }}). It is often presented as the purest expression of liberty, a system where individuals can truly flourish unhindered by external command.
 
-![Anarchism]({{ "/assets/images/casestudies/politics/anarchy.webp" | relative_url }})
+![Anarchism]({{ "/assets/images/casestudies/politics/anarchism2.webp" | relative_url }})
 
 This case study will argue that, from a [scientific worldview]({{ "/glossary/" | relative_url }}#scientific-worldview), while anarchism's critiques of state power often *highlight real dysfunctions and* [lock-ins]({{ "/case-studies/locked-in/" | relative_url }}) (as seen in [The Bureaucratic Machine]({{ "/case-studies/politics/bureaucratic-machine/" | relative_url }})), its core premise represents a significant "[Mismatch]({{ "/case-studies/mismatches/" | relative_url }})" with the requirements for stable, large-scale [cooperation]({{ "/glossary/" | relative_url }}#cooperation) among non-kin humans. While small, high-trust [groups]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}) might spontaneously self-organise, the objective realities of managing public goods, externalises, and conflict resolution in complex, anonymous societies pose _insurmountable challenges_{: .warn} for a purely stateless model. We will examine how the *"dream of no rulers"* often overlooks fundamental aspects of [evolutionary psychology]({{ "/guide/human-history/psychology/" | relative_url }}) and *the pragmatic need for formalized mechanisms of collective action*, leading to either chaos, the emergence of informal power structures, or a return to coercion.
 
@@ -160,6 +160,8 @@ True freedom in a complex society is not the absence of all constraints, but the
 
 _The dream of no rulers, while appealing to an [innate]({{ "/glossary/" | relative_url }}#innate) desire for freedom, is a profound mismatch with the objective realities of human psychology and the practical requirements for stable, large-scale cooperation beyond the intimate, kin-based group._{: .subtle}
 
+---
+
 ## Conclusion: A Verdict on a Beautiful but Flawed Ideal
 
 If we had to get it right, as if the stability and liberty of our societies depended on it—because it does—what would our conclusion be?
@@ -183,5 +185,7 @@ A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relati
 > Ultimately, the _dream of no rulers_{: .bold}, *while beautiful in its idealism, is* _objectively unrealistic_{: .warn} *for complex, large-scale human societies*. 
 
 A rational society must grapple with _the necessity of governance_{: .bold}, focusing its efforts on designing systems that _minimise coercion_{: .cool} while _maximizing cooperation_{: .cool}, *liberty, and the provision of collective goods*.
+
+![Anarchism]({{ "/assets/images/casestudies/politics/anarchism.webp" | relative_url }})
 
 _True freedom requires functional governance to protect us from unaccountable power._{: .mark}

@@ -121,7 +121,7 @@ Ultimately, the deep frustration we feel when dealing with state institutions is
 
 If we had to get it right, as if the well-being and [freedom]({{ "/case-studies/law/pragmatic/liberty/" | relative_url }}) of citizens depended on it—because it does—what would our conclusion be?
 
-_The challenge is not to eliminate all institutions, but to make them smaller, smarter, more flexible, and more human-compatible—a servant of the people, continuously learning and adapting, rather than a self-perpetuating machine that inadvertently undermines the very well-being it professes to protect._ {: .mark}
+_The challenge is not to eliminate all institutions, but to make them smaller, smarter, more flexible, and more human-compatible—a servant of the people, continuously learning and adapting, rather than a self-perpetuating machine that inadvertently undermines the very well-being it professes to protect._{: .mark}
 
 - _The Lock-In Effect is Real and Potent:_{: .bullet} Bureaucracies are not neutral instruments. They develop **powerful vested interests** in their own perpetuation, often prioritizing self-preservation and adherence to internal procedures over *responsiveness to evidence* or *actual citizen needs*.
 
@@ -143,4 +143,4 @@ A truly rational, evidence-based approach to governance would acknowledge these 
 
 The challenge is not to eliminate all institutions, but to make them smaller, smarter, more flexible, and more human-compatible—a servant of the people, continuously learning and adapting, rather than a self-perpetuating machine that inadvertently undermines the very well-being it professes to protect.
 
-_The machine must serve people, never itself._ {: .mark}
+_The machine must serve people, never itself._{: .subtle}

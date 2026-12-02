@@ -10,13 +10,13 @@ tags: [Worldview, Values, Compassion, Evidence, Narratives, Rational, Rights, Al
 
 ### Overview
 
-_What does it mean to be a *"good"* person?_{: .subtle}
+_What does it mean to be a "good" person?_{: .subtle}
 
 For a _Roman nobleman_{: .bold}, "good" meant being powerful, proud, courageous, and noble. It meant celebrating strength, ambition, and the glory of conquest. For an _early Christian_{: .bold} living under Roman rule, "good" meant being humble, [compassionate]({{ "/glossary/" | relative_url }}#altruism), meek, and forgiving. It meant celebrating the poor, the weak, and the suffering.
 
 _These are not just slightly different value systems._{: .mark} They are _fundamentally opposed_{: .warn}, _mutually exclusive_{: .warn} definitions of _human excellence_{: .bold}. They represent two warring *moral* [narratives]({{ "/case-studies/narratives/" | relative_url }}) *that have been locked in a struggle for the soul of Western* [civilisation]({{ "/glossary/" | relative_url }}#civilisations) *for two thousand years*.
 
-This Case Study will explore a profound clash, first identified by the thinker Friedrich Nietzsche: the battle between *"_Master Morality_{: .neon}"* and *"_Slave Morality_{: .neon}"*. We will not ask which side is "right". Instead, we will [wipe the slate clean]({{ "/guide/clean-slate/" | relative_url }}) and analyse them as _competing psychological and social strategies_{: .cool}, examining their objective consequences and what their long war teaches us about the nature of morality itself.
+This Case Study will explore a profound clash, first identified by the thinker Friedrich Nietzsche: the battle between "_Master Morality_{: .neon}" and "_Slave Morality_{: .neon}". We will not ask which side is "right". Instead, we will [wipe the slate clean]({{ "/guide/clean-slate/" | relative_url }}) and analyse them as _competing psychological and social strategies_{: .cool}, examining their objective consequences and what their long war teaches us about the nature of morality itself.
 
 ---
 
@@ -66,7 +66,7 @@ When we look at history, we see that both of these moral operating systems produ
 
 #### The Consequences of Master Morality
 
-- _The "Good":_{: .bullet} This worldview produced the Roman Republic and Empire. It built the aqueducts, the roads, and the Colosseum. It created epic poetry, stoic philosophy, and a system of [law]({{ "/case-studies/law/theory/" | relative_url }}) that shaped the West. It valued excellence and pushed human potential for _order to its limits_{: .cool}.
+- _The "Good":_{: .bullet} This worldview produced the Roman Republic and Empire. It built the aqueducts, the roads, and the Colosseum. It created epic poetry, stoic philosophy, and a system of [law]({{ "/case-studies/law/theory/" | relative_url }}) that shaped the West. It valued excellence and pushed human potential _to its limits_{: .cool}.
 
 - _The "Bad":_{: .bullet} Its foundation was _brutal and merciless_{: .warn}. It justified _slavery_{: .warn} on a massive scale, the conquest and _slaughter_{: .warn} of "barbarian" peoples, and the bloody spectacle of gladiatorial games for public amusement. The weak had no [rights]({{ "/case-studies/politics/governance/rights/" | relative_url }}), and compassion was often seen as a contemptible weakness.
 
@@ -102,7 +102,7 @@ A [rational]({{ "/glossary/" | relative_url }}#rational), [scientific worldview]
 
 - _Embrace the "Master's" Drive for Excellence:_{: .bullet} We should value ambition, courage, self-discipline, and the pursuit of greatness. _Human achievement_{: .cool} is *celebrated in a healthy society*.
 
-- _Integrate the "Slave's" Discovery of Compassion:_{: .bullet} We must temper this drive with the profound insight that a society's strength is measured by how it treats its most vulnerable. Compassion, [empathy]({{ "/glossary/" | relative_url }}#empathy) and a _robust social safety net_{: .cool} are not weaknesses; they are the hallmarks of a confident and advanced civilisation. Evidence shows while [culture]({{ "/glossary/" | relative_url }}#culture) can help [cooperation]({{ "/glossary/" | relative_url }}#cooperation) with it's "normals", humans are in fact [*naturally* prosocial](artcles/10-science/75-altruism.md)
+- _Integrate the "Slave's" Discovery of Compassion:_{: .bullet} We must temper this drive with the profound insight that a society's strength is measured by how it treats its most vulnerable. Compassion, [empathy]({{ "/glossary/" | relative_url }}#empathy) and a _robust social safety net_{: .cool} are not weaknesses; they are the hallmarks of a confident and advanced civilisation. Evidence shows while [culture]({{ "/glossary/" | relative_url }}#culture) can help [cooperation]({{ "/glossary/" | relative_url }}#cooperation) with it's "normals", humans are in fact [naturally prosocial]({{ "/guide/human-history/altruism-and-cruelty/" | relative_url }})
 
 - _Reject the Poison of Both:_{: .bullet} We must reject the Master's contempt for the weak and the Slave's resentment of the strong.
 
