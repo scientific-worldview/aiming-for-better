@@ -1,9 +1,12 @@
 ---
 layout: null
 ---
-{%- assign valid_pages = site.html_pages | where_exp: "p", "p.title != nil" -%}
+{%- assign valid_pages = site.html_pages | where_exp: "p", "p.title != nil" | sort: "title" -%}
+{%- assign home_page = valid_pages | where: "url", "/" -%}
+{%- assign other_pages = valid_pages | where_exp: "p", "p.url != '/'" -%}
+{%- assign ordered_pages = home_page | concat: other_pages -%}
 [
-  {%- for page in valid_pages -%}
+  {%- for page in ordered_pages -%}
   {
     "title": {{ page.title | jsonify }},
     "url": {{ page.url | relative_url | jsonify }},
