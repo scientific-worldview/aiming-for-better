@@ -2,14 +2,15 @@
 layout: null
 ---
 {%- assign root_pages = site.html_pages | where_exp: "p", "p.title != nil" | where_exp: "p", "p.title != 'Posts'" -%}
-{%- assign home_page = root_pages | where: "url", "/" -%}
-{%- assign other_root = root_pages | where_exp: "p", "p.url != '/'" | sort: "title" -%}
-{%- assign collection_docs = site.documents | where_exp: "d", "d.title != nil" | sort: "title" -%}
-{%- assign all_items = home_page | concat: other_root | concat: collection_docs -%}
+{%- assign collection_docs = site.documents | where_exp: "d", "d.title != nil" -%}
+{%- assign all_items = root_pages | concat: collection_docs -%}
 [
   {%- for item in all_items -%}
   {
     "title": {{ item.title | jsonify }},
+    "order": {{ item.nav_order | default: item.order | default: item.weight | default: 999999 | jsonify }},
+    "file_path": {{ item.path | jsonify }},
+    "date": {{ item.date | date: "%Y-%m-%d" | jsonify }},
     "section": {{ item.collection | default: "general" | jsonify }},
     "url": {{ item.url | relative_url | jsonify }},
     "tags": {{ item.tags | jsonify }},
