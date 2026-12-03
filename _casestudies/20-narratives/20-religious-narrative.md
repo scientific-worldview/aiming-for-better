@@ -31,7 +31,7 @@ _When a personal, untestable narrative makes objective claims and demands public
 
 Let's set aside the complex theology and [sacred]({{ "/glossary/" | relative_url }}#sacred) texts for a moment. Let's set aside what we know about physics and chemistry and the [theory]({{ "/glossary/" | relative_url }}#theory) of [evolution]({{ "/guide/human-history/evolution/" | relative_url }}).
 
-If we start from **"I don't know"**, how do we rebuild our [worldview]({{ "/glossary/" | relative_url }}#worldview)? This website has followed the following [First Principles]({{ "/guide/first-principles/" | relative_url }}): [testability]({{ "/guide/first-principles/testability/" | relative_url }}), _objectivity_{: .bold} and _reliable evidence_{: .bold}.
+If we start from **"I don't know"**, how do we rebuild our [worldview]({{ "/glossary/" | relative_url }}#worldview)? This project has followed the following [First Principles]({{ "/guide/first-principles/" | relative_url }}): [testability]({{ "/guide/first-principles/testability/" | relative_url }}), _objectivity_{: .bold} and _reliable evidence_{: .bold}.
 
 ---
 

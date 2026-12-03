@@ -1,2 +1,2 @@
 # aiming-for-better
-A Jekyll website
+A Jekyll project

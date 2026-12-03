@@ -9,7 +9,7 @@ permalink: /help/
 
 ### Suggestions
 
-1. If you have trouble reading this website and you don't wear glasses, why not use the zoom function found in the "Settings" of all web browsers? For example, you could change the zoom level from 100% to 120% or more.
+1. If you have trouble reading this project and you don't wear glasses, why not use the zoom function found in the "Settings" of all web browsers? For example, you could change the zoom level from 100% to 120% or more.
 
 ### Big Words
 

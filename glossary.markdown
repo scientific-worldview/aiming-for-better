@@ -311,6 +311,7 @@ _Behind Closed Doors_{: .glossary #behind-closed-doors}
 ---
 
 _Beliefs_{: .glossary #beliefs}
+
 The internal acceptance, conviction, or psychological stance that a specific proposition, [narrative]({{ "/case-studies/narratives/" | relative_url }}), or [worldview]({{ "/glossary/" | relative_url }}#worldview) is *"true"*. In [human psychology]({{ "/guide/human-history/psychology/" | relative_url }}), [beliefs]({{ "/glossary/" | relative_url }}#beliefs) can *exist entirely* _independent_{: .warn} of [objective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) reality; they may be _inherited_{: .bold} through cultural [socialisation]({{ "/case-studies/society/sociology/socialisation/" | relative_url }}), driven by *emotional needs*, or constructed from *unevidenced* [narratives]({{ "/case-studies/narratives/" | relative_url }}), *making them* fundamentally _distinct from verified facts_{: .mark}.
 
 ---

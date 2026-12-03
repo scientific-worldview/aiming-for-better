@@ -53,7 +53,7 @@ Imagine [wiping the slate clean]({{ "/guide/clean-slate/" | relative_url }}).
 
 What would your worldview look like if you **rebuilt it carefully** — using observation, using [testable claims]({{ "/guide/first-principles/testability/" | relative_url }}), using [logical thinking]({{ "/guide/thinking-for-yourself/" | relative_url }}) and based on reliable [evidence]({{ "/guide/first-principles/evidence/" | relative_url }})?
 
-This website is a [thought experiment]({{ "/glossary/" | relative_url }}#experiment) in exactly that.
+This project is a [thought experiment]({{ "/glossary/" | relative_url }}#experiment) in exactly that.
 
 ---
 
@@ -67,7 +67,7 @@ This project is for anyone who’s ever asked:
 
 - “Is it possible to make **better decisions** — individually or as a society?”
 
-You don’t need a science degree. You just need a willingness to think clearly, stay curious, and be open to challenging what you take for granted — including the assumptions behind this very website.
+You don’t need a science degree. You just need a willingness to think clearly, stay curious, and be open to challenging what you take for granted — including the assumptions behind this very project.
 
 ---
 
@@ -91,7 +91,7 @@ You already have a worldview.
 
 The question is: Is it helping you think clearly and live wisely — or just keeping you comfortable within _The Herd?_{: .retro}
 
-This website is here to explore what changes *when we ask that question seriously*.
+This project is here to explore what changes *when we ask that question seriously*.
 
 ![Sheep]({{ "/assets/images/guide/sheep-trip.webp" | relative_url }})
 

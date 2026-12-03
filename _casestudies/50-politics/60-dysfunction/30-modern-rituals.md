@@ -203,7 +203,7 @@ Ultimately, the *endless loop of performative action* is exactly what happens wh
 
 - _Diversity, Equity, and Inclusion (DEI) Statements & Training (without structural change):_{: .bullet}
 
-  - _Ritual:_{: .bullet} Companies issue public statements supporting DEI, update their websites with diverse imagery, hire DEI consultants, and conduct mandatory training sessions. This *signals commitment to social justice*.
+  - _Ritual:_{: .bullet} Companies issue public statements supporting DEI, update their projects with diverse imagery, hire DEI consultants, and conduct mandatory training sessions. This *signals commitment to social justice*.
 
   - _Impact:_{: .bullet} While valuable in principle, if not accompanied by fundamental shifts in hiring practices, promotion pathways, pay equity, and truly inclusive cultures, these actions can become performative. They create a veneer of progress without altering systemic [biases]({{ "/guide/thinking-for-yourself/cognitive-biases/" | relative_url }}) or increasing genuine equity. Employee retention rates for diverse hires, promotion statistics, and pay gaps often remain stagnant.
 

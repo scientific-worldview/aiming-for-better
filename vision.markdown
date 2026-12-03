@@ -11,7 +11,7 @@ permalink: /vision/
 
 ### A Dream
 
-The ultimate _vision_{: .neon} of this website is _world peace_{: .bold} and an end to all **war**, **violence**, and **unnecessary suffering**.
+The ultimate _vision_{: .neon} of this project is _world peace_{: .bold} and an end to all **war**, **violence**, and **unnecessary suffering**.
 
 ![Dream]({{ "/assets/images/dream.webp" | relative_url }})
 

@@ -24,7 +24,7 @@ Would you still trust your gut, your upbringing, or the way things have “alway
 
 ![I Don't Know]({{ "/assets/images/guide/first-principles/idontknow.webp" | relative_url }})
 
-That’s the [clean slate]({{ "/glossary/" | relative_url }}#clean-slate) challenge at the heart of this website.
+That’s the [clean slate]({{ "/glossary/" | relative_url }}#clean-slate) challenge at the heart of this project.
 
 ---
 

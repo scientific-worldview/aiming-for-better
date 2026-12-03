@@ -19,7 +19,7 @@ How can we start building a **reliable framework** for *understanding the world*
 
 ![First-Principles]({{ "/assets/images/guide/first-principles/principles.webp" | relative_url }})
 
-This website proposes starting with [first principles]({{ "/glossary/" | relative_url }}#first-principles)—foundational ideas that are [rational]({{ "/glossary/" | relative_url }}#rational), practical, and self-evident to anyone adopting a truly open, critical, and [evidence-based]({{ "/guide/first-principles/evidence/" | relative_url }}) mindset. They serve as our intellectual compass, guiding how we appraise ideas, claims, and beliefs going forward.
+This project proposes starting with [first principles]({{ "/glossary/" | relative_url }}#first-principles)—foundational ideas that are [rational]({{ "/glossary/" | relative_url }}#rational), practical, and self-evident to anyone adopting a truly open, critical, and [evidence-based]({{ "/guide/first-principles/evidence/" | relative_url }}) mindset. They serve as our intellectual compass, guiding how we appraise ideas, claims, and beliefs going forward.
 
 Each of these principles is introduced briefly below.
 

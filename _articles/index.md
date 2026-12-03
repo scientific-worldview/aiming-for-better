@@ -6,7 +6,7 @@ description: ""
 permalink: "/articles/"
 tags: [Evidence]
 ---
-This website is written for curious minds of all backgrounds, not just academics or experts. That means we’ve tried to keep the main pages as clear, straightforward, and jargon-free as possible. We try our best to avoid big words and complex ideas. Not because they’re bad — but because the goal here is understanding and accessibility.
+This project is written for curious minds of all backgrounds, not just academics or experts. That means we’ve tried to keep the main pages as clear, straightforward, and jargon-free as possible. We try our best to avoid big words and complex ideas. Not because they’re bad — but because the goal here is understanding and accessibility.
 
 To keep things focused, I’ve tried not to go off on long tangents or overload each page with side notes. But sometimes, a topic deserves a closer look. That’s why this section was included.
 

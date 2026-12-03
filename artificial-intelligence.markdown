@@ -10,7 +10,7 @@ tags: [Narratives, Evidence, Psychology, Evidence-Based, Mismatches, Rational, R
 
 ### The Role of Artificial Intelligence
 
-_Transparency_{: .cool} is a core principle of this project. If we are to advocate for an [evidence-based]({{ "/guide/first-principles/evidence/" | relative_url }}), [rational]({{ "/glossary/" | relative_url }}#rational) approach to the world, we must be entirely _honest_{: .bold} about *how this website was created*. To that end, I want to be upfront: the text and structure you see across these pages were *brought to life* with the _assistance_{: .bold} of **artificial intelligence**.
+_Transparency_{: .cool} is a core principle of this project. If we are to advocate for an [evidence-based]({{ "/guide/first-principles/evidence/" | relative_url }}), [rational]({{ "/glossary/" | relative_url }}#rational) approach to the world, we must be entirely _honest_{: .bold} about *how this project was created*. To that end, I want to be upfront: the text and structure you see across these pages were *brought to life* with the _assistance_{: .bold} of **artificial intelligence**.
 
 ### The Origin of the Ideas
 
@@ -72,18 +72,18 @@ Across the hundreds of pages on this site, _I have personally written many thous
 
 - _Active Dissent:_{: .bullet} _I rarely accepted an AI response on the first try._{: .mark} I frequently _disagreed_{: .warn} with the output, _insisted_{: .bold} upon *strict alterations*, and forced the machine to refine its logic until it perfectly matched my *intended arguments*.
 
-- _Obsessive Refinement:_{: .bullet} Once a draft was "finished", the work was still not done. I have _returned_{: .bold} to almost every page on this site multiple times to manually strip away overly academic, pseudoscientific, or overly technical jargon. _My goal is for this project to be as accessible and web-friendly as possible_{: .mark}, requiring a *massive editorial effort* on my part. (In terms of *"massive editorial effort"*, you will notice the various _highlighting_{: .bold} of orange bold, green italic, yellow highlight, and so forth. I created these several highlights in CSS and it took me _several_{: .warn} weeks to apply, *deciding* which words/phrases should be "styled". I believe it makes the *website look better* but others might **think it OTT!**)
+- _Obsessive Refinement:_{: .bullet} Once a draft was "finished", the work was still not done. I have _returned_{: .bold} to almost every page on this site multiple times to manually strip away overly academic, pseudoscientific, or overly technical jargon. _My goal is for this project to be as accessible and web-friendly as possible_{: .mark}, requiring a *massive editorial effort* on my part. (In terms of *"massive editorial effort"*, you will notice the various _highlighting_{: .bold} of orange bold, green italic, yellow highlight, and so forth. I created these several highlights in CSS and it took me _several_{: .warn} weeks to apply, *deciding* which words/phrases should be "styled". I believe it makes the *project look better* but others might **think it OTT!**)
 
 Note: If you want to remove highlighting if you think it is excessive, please do so in [Settings]({{ "/settings/" | relative_url }})
 
-Even with the _immense power_{: .bold} of **artificial intelligence** acting as a sounding board and editor, _bringing this website to life still took well over a year of dedicated, solitary work_{: .mark}, and I intend for it to be an *ongoing, evolving project*.
+Even with the _immense power_{: .bold} of **artificial intelligence** acting as a sounding board and editor, _bringing this project to life still took well over a year of dedicated, solitary work_{: .mark}, and I intend for it to be an *ongoing, evolving project*.
 
 ### The Message is What Matters
 
 Ultimately, I make **no apologies** for using *every tool at my disposal* to build this platform. Without AI, the **sheer volume** of this work might have taken me *several more years to complete*, if I had ever managed to finish it at all.
 
-But the **method** of this website's creation is *secondary to its purpose*. _The most important thing about this project is the message itself._{: .mark} I want to impart the *urgent need* for [critical thinking]({{ "/guide/thinking-for-yourself/" | relative_url }}). I want to _advocate_{: .bold} for the *widespread application* of [the evidence-based scientific method]({{ "/guide/first-principles/scientific-method/" | relative_url }}). I am certain that these are not just *academic concepts*, but the only **reliable tools** we have to *improve the human condition* at a faster pace than history has previously allowed. If AI can _help_{: .bold} deliver that message to a wider audience, _then it has served its purpose perfectly._{: .mark}
+But the **method** of this project's creation is *secondary to its purpose*. _The most important thing about this project is the message itself._{: .mark} I want to impart the *urgent need* for [critical thinking]({{ "/guide/thinking-for-yourself/" | relative_url }}). I want to _advocate_{: .bold} for the *widespread application* of [the evidence-based scientific method]({{ "/guide/first-principles/scientific-method/" | relative_url }}). I am certain that these are not just *academic concepts*, but the only **reliable tools** we have to *improve the human condition* at a faster pace than history has previously allowed. If AI can _help_{: .bold} deliver that message to a wider audience, _then it has served its purpose perfectly._{: .mark}
 
-If you want to _discover this message_{: .bold}, *please enjoy this website*. I advise starting with the [Thinking Guide]({{ "/guide/" | relative_url }}) and then move onto [Case Studies]({{ "/case-studies/" | relative_url }}). _I really hope you enjoy this website and that it offers you plenty of food for thought._{: .mark}
+If you want to _discover this message_{: .bold}, *please enjoy this project*. I advise starting with the [Thinking Guide]({{ "/guide/" | relative_url }}) and then move onto [Case Studies]({{ "/case-studies/" | relative_url }}). _I really hope you enjoy this project and that it offers you plenty of food for thought._{: .mark}
 
 **October Talisman, 2026**

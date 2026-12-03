@@ -13,7 +13,7 @@ tags: [Survival, Evolution, Evidence, Narratives, Natural, Theory, Meaning, Natu
 
 The [theory]({{ "/glossary/" | relative_url }}#theory) of [evolution]({{ "/guide/human-history/evolution/" | relative_url }}) is no longer “just theory”. It is no longer “tentative”. It has so much overwhelming, [reliable evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) that to a reasonable person it should be considered fact. Hence, it follows from the [first principle]({{ "/guide/first-principles/" | relative_url }}), “There are [correct answers]({{ "/guide/first-principles/correct-answers/" | relative_url }}) to objective phenomena”, that given such overwhelming, reliable evidence that when I appraise the world, this is something I regard as absolute fact. It is 100% a certainty to me. I know for certain that I am the product of millions upon millions of years of evolution.
 
-It is not my purpose to give the arguments or evidence here. Richard Dawkins and others have already produced numerous books and websites. But what I will add here, is that I also know the purpose of my life.
+It is not my purpose to give the arguments or evidence here. Richard Dawkins and others have already produced numerous books and projects. But what I will add here, is that I also know the purpose of my life.
 
 If you like, you could call it a scientific origin myth. It is found in chapter two of “The Selfish Gene”, the first book of zoologist and evolutionary biologist Dawkins. I will try to summarise it here:
 
@@ -56,7 +56,7 @@ Survival machines for genes. That’s all any organism is. It matters not to **�
 
 Survival machines that have evolved sentience, such as humans, can be somewhat discomfited when they learn this, especially if it shatters their [intersubjective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) delusions. However, I think it should be regarded as liberating:
 
-While this is the purpose of our life—that we must accept—we are still capable of giving [meaning]({{ "/glossary/" | relative_url }}#meaning) to existence through subjective experience. This website includes the article entitled: [Nietzsche's Hammer]({{ "/articles/10-science/60-the-replicators/" | relative_url }}), that explores how Friederich Nietzsche (my favourite philosopher but who would not have known about DNA, genes, survival machines, etc) might have undergone his proposed “revaluation of all values” in the light of such.
+While this is the purpose of our life—that we must accept—we are still capable of giving [meaning]({{ "/glossary/" | relative_url }}#meaning) to existence through subjective experience. This project includes the article entitled: [Nietzsche's Hammer]({{ "/articles/10-science/60-the-replicators/" | relative_url }}), that explores how Friederich Nietzsche (my favourite philosopher but who would not have known about DNA, genes, survival machines, etc) might have undergone his proposed “revaluation of all values” in the light of such.
 
 For now, my initial point was that we must finally recognise and accept that we are evolved, and the proliferation of [narratives]({{ "/case-studies/narratives/" | relative_url }}) we’ve constructed over the last several thousand years or so, must be rejected or reevaluated in light of this.
 

@@ -13,7 +13,7 @@ tags: [Evidence, Autonomy, Poverty, Safeguard, Survival, Anthropology, Beliefs, 
 
 Assisted dying is one of the most personal and emotionally charged topics in modern _public debate_{: .bold}. It touches *deep concerns* about pain, dignity, control, [compassion]({{ "/glossary/" | relative_url }}#altruism), and the role of [society]({{ "/case-studies/society/social-structures/" | relative_url }}) in matters of life and death.
 
-Like abortion and drug [laws]({{ "/case-studies/law/theory/" | relative_url }}), this issue is often shaped by *powerful* [intersubjective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) beliefs—[religious]({{ "/glossary/" | relative_url }}#religion), moral, and cultural. To cut through the noise, let's apply this website's _Thinking Guide_{: .cool}:
+Like abortion and drug [laws]({{ "/case-studies/law/theory/" | relative_url }}), this issue is often shaped by *powerful* [intersubjective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) beliefs—[religious]({{ "/glossary/" | relative_url }}#religion), moral, and cultural. To cut through the noise, let's apply this project's _Thinking Guide_{: .cool}:
 
 - Start with a [clean slate]({{ "/guide/clean-slate/" | relative_url }})
 

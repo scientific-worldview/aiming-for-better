@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Settings"
-subtitle: "Change Website Settings"
+subtitle: "Change project Settings"
 section: settings
 opq: 0.9
 permalink: /settings/

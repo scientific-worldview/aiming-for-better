@@ -102,7 +102,7 @@ _The verdict is clear: the modern "normal" diet is profoundly unhealthy for our 
 
 _The modern diet is the canary in the coal mine._{: .mark} It is the *clearest evidence* and most *personal example* of how the "[Transition]({{ "/guide/human-history/agricultural-transition/" | relative_url }})" to civilisation has created a world that is often **at war with our own biology**.
 
-It demonstrates a *principle that applies to many topics* we discuss throughout this website.
+It demonstrates a *principle that applies to many topics* we discuss throughout this project.
 
 Just as our bodies suffer when fed a diet we are not designed for, so our minds and societies suffer when:
 

@@ -99,7 +99,7 @@ But we must also acknowledge the _costs_{: .warn}:
 
 - *Mental illness* is widespread and rising  
 - *Loneliness and alienation* are epidemic  
-- Many laws, therapies, and institutions **lack scientific foundation** (as we explore thoroughly in the [Case Studies]({{ "/case-studies/" | relative_url }}) section of this website).
+- Many laws, therapies, and institutions **lack scientific foundation** (as we explore thoroughly in the [Case Studies]({{ "/case-studies/" | relative_url }}) section of this project).
 - Cultural norms still restrict expression, reinforce [inequality]({{ "/glossary/" | relative_url }}#inequality), and ignore our biological needs  
 
 These aren’t small glitches. They’re consequences of *systems designed without regard for* **human nature**.

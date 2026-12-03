@@ -8,7 +8,7 @@ permalink: /licenses/
 tags: [Rights, Adaptation, Connection]
 ---
 
-This page explains how the *written content* and *source code* on this website may be used, shared, or reused.
+This page explains how the *written content* and *source code* on this project may be used, shared, or reused.
 
 Unless stated otherwise:
 
@@ -53,7 +53,7 @@ Under the following conditions:
 
 ### 💻 Code License (MIT)
 
-All software, code samples, templates, and configuration files from this website or its public repositories are licensed under the MIT License:
+All software, code samples, templates, and configuration files from this project or its public repositories are licensed under the MIT License:
 
 ### MIT License
 
