@@ -194,4 +194,4 @@ A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relati
 
 Ultimately, the challenge is not to eliminate charisma, for it is a powerful human force. Instead, it is to temper its primal pull with rigorous rationality, robust democratic safeguards, and an unwavering commitment to objective truth, ensuring that leadership serves the collective well-being rather than merely satisfying an ancient, emotional craving for a strong leader.
 
-_A resilient democracy requires a scientific worldview, not the fragile magnetism of a single saviour.{: .mark}_
+_A resilient democracy requires a scientific worldview, not the fragile magnetism of a single saviour_{: .mark}

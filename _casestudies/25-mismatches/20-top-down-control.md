@@ -36,7 +36,7 @@ In a hunter-gatherer band, social control was:
 
 - _Based on Moral Emotions:_{: .bullet} Our [brains]({{ "/case-studies/who-we-are/brain/" | relative_url }}) [evolved]({{ "/guide/human-history/evolution/" | relative_url }}) a _powerful suite of moral emotions_{: .bold} to navigate this system. Guilt and shame acted as an internal brake, making us feel bad when we violated group norms. [Outrage]({{ "/case-studies/politics/political-dynamics/moral-outrage/" | relative_url }}) motivated us to collectively punish freeloaders and bullies.
 
-- _Intrinsic:_{: .bullet} For the most part, people behaved well not because they feared a formal punishment, but because they had an [innate]({{ "/glossary/" | relative_url }}#innate) desire to be a valued member_{: .mark} of [the group]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}).
+- _Intrinsic:_{: .bullet} For the most part, people behaved well not because they feared a formal punishment, but because they had an [innate]({{ "/glossary/" | relative_url }}#innate) _desire to be a valued member_{: .mark} of [the group]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}).
 
 _This was our [natural]({{ "/glossary/" | relative_url }}#natural) state: a system of self-regulation built on the power of reputation and the deep human need for social belonging._{: .subtle}
 

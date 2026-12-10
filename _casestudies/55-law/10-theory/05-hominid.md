@@ -12,7 +12,7 @@ tags: [Evidence, Fairness, Psychology, Anthropology, Biases, Cooperation, Cultur
 
 ### Pre-Human & Early Hominid Justice: The Roots of Fairness & Retribution
 
-Before written [laws]({{ "/case-studies/law/theory/" | relative_url }}), before formal courts, and long before abstract theories of [justice]({{ "/glossary/" | relative_url }}#justice-and-injustice), our ancestors—and even our *primate* relatives—displayed behaviours that clearly foreshadow what we now recognise as *fairness*, [reciprocity]({{ "/glossary/" | relative_url }}#reciprocity), and *retribution*. When chimpanzees share meat after a hunt, or capuchin monkeys react angrily to unequal rewards, we are observing the [evolutionary]({{ "/guide/human-history/" | relative_url }}) roots* of our _moral and legal instincts_{: .neon}.
+Before written [laws]({{ "/case-studies/law/theory/" | relative_url }}), before formal courts, and long before abstract theories of [justice]({{ "/glossary/" | relative_url }}#justice-and-injustice), our ancestors—and even our *primate* relatives—displayed behaviours that clearly foreshadow what we now recognise as *fairness*, [reciprocity]({{ "/glossary/" | relative_url }}#reciprocity), and *retribution*. When chimpanzees share meat after a hunt, or capuchin monkeys react angrily to unequal rewards, we are observing the [evolutionary]({{ "/guide/human-history/" | relative_url }}) roots of our _moral and legal instincts_{: .neon}.
 
 The prevailing assumption is that _law and justice_{: .bold} are uniquely human _inventions_{: .cool}—products of advanced reasoning, philosophy, or social contracts. When confronted with apparently [innate]({{ "/glossary/" | relative_url }}#innate) moral reactions, explanations often default to abstract ideals or divine origins.
 
@@ -93,7 +93,7 @@ Pre-human and early hominid justice is not speculative—it is observable and [t
 - _Objective:_{: .bullet} Observable behaviour, neural activity, and measurable group outcomes such as _cohesion_{: .cool} or conflict reduction.
 - _Intersubjective:_{: .bullet} Shared feelings of “this is unfair” or “this violates expectations,” which later become formal moral rules.
 
-The key point is that [subjective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) moral feelings evolved because they produced objective [survival]({{ "/glossary/" | relative_url }}#survival) benefits*.
+The key point is that [subjective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) moral feelings evolved because they produced objective [survival]({{ "/glossary/" | relative_url }}#survival) benefits.
 
 #### Only EVIDENCE Matters
 

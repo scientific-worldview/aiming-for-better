@@ -14,7 +14,7 @@ permalink: "/guide/obstacles/fear-mongering/"
 
 Fear _short-circuits_{: .warn} _critical thinking_{: .bold}. It bypasses [first principles]({{ "/guide/first-principles/" | relative_url }}), disables evidence-[testing]({{ "/guide/first-principles/testability/" | relative_url }}), and plugs directly into our _evolutionary [survival]({{ "/glossary/" | relative_url }}#survival) instincts_{: .bold}.
 
-Whether it’s a sabre-toothed tiger or a modern political threat, our response is the same: *fight, freeze, or [obey]({{ "/glossary/" | relative_url }}#obedience).
+Whether it’s a sabre-toothed tiger or a modern political threat, our response is the same: _fight_{: .bold}, **freeze**, or [obey]({{ "/glossary/" | relative_url }}#obedience).
 
 ![Fear-Mongering]({{ "/assets/images/guide/obstacles/monger.webp" | | relative_url }})
 

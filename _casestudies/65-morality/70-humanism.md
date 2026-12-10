@@ -49,7 +49,7 @@ If there is no divine plan or *cosmic purpose*, then what is the goal of a good 
 
 #### 3. The Framework is Individual Liberty and Social Responsibility
 
-Humanism seeks to *balance* the [rights]({{ "/case-studies/politics/governance/rights/" | relative_url }}) of the individual* with the *needs of the community*.
+Humanism seeks to *balance* the [rights]({{ "/case-studies/politics/governance/rights/" | relative_url }}) of the *individual* with the *needs of the community*.
 
 - _The Dignity of the Individual:_{: .bullet} It champions the fundamental rights and [autonomy]({{ "/glossary/" | relative_url }}#autonomy) of each person, including freedom of speech, freedom of conscience, and the right to direct one's own life, as long as one does not cause _harm_{: .warn} to others.
 

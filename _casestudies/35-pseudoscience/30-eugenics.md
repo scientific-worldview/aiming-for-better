@@ -74,7 +74,7 @@ The eugenics narrative created a powerful [lock-in]({{ "/case-studies/locked-in/
 
 - _The "Progressive" Reformers:_{: .bullet} Many eugenicists were not "right-wing reactionaries"; they were "progressives" who saw eugenics as a rational, scientific tool for social engineering. They believed they were building a better, healthier, more efficient society. This gave the movement a *veneer* of _benevolent utopianism_{: .bold}.
 
-- _The Political Class:_{: .bullet} Politicians embraced eugenics as a simple "scientific" solution to *complex social problems*. It was easier to blame _"bad genes"_{: .bold} for poverty and crime than to address the difficult, systemic issues of _economic [inequality]({{ "/glossary/" | relative_url }}#inequality) and [_social injustice_{: .bold}]({{ "/glossary/" | relative_url }}#justice-and-injustice).
+- _The Political Class:_{: .bullet} Politicians embraced eugenics as a simple "scientific" solution to *complex social problems*. It was easier to blame _"bad genes"_{: .bold} for poverty and crime than to address the difficult, systemic issues of economic [inequality]({{ "/glossary/" | relative_url }}#inequality) and [_social injustice_{: .bold}]({{ "/glossary/" | relative_url }}#justice-and-injustice).
 
 - _The Racist and Nativist Movements:_{: .bullet} Eugenics provided the perfect "scientific" _justification_{: .warn} for those who wanted to *restrict immigration* and *maintain* racial [hierarchies]({{ "/glossary/" | relative_url }}#hierarchies).
 

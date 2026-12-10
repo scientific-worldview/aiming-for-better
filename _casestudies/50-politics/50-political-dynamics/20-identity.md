@@ -202,4 +202,4 @@ A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relati
 
 > Ultimately, the challenge of "Identity Politics" is to harness the empowering force of group solidarity for justice, while simultaneously guarding against its inherent tendency towards division. It requires a continuous, conscious effort to build a society where all identities are respected, but where our *shared humanity* and *commitment to objective truth* ultimately prevail.
 
-_A society that fragments into tribes cannot stand as a unified whole.{: .mark}_
+_A society that fragments into tribes cannot stand as a unified whole_{: .mark}

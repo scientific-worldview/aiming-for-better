@@ -187,7 +187,7 @@ Ultimately, the *endless loop of performative action* is exactly what happens wh
 
   - _Impact:_{: .bullet} While useful for gathering information, many such bodies are designed to delay action, manage public anger, or simply generate recommendations that are never fully implemented. The formation of the task force becomes the action, rather than its (often ignored) recommendations.
 
-- "Zero Tolerance" Policies in Schools/Workplaces:_{: .bullet}
+- _"Zero Tolerance" Policies in Schools/Workplaces:_{: .bullet}
 
   - _Ritual:_{: .bullet} Implementing _zero tolerance_{: .bold} for issues like bullying, harassment, or drug use sends a *strong message* that the institution is taking the problem seriously and will not permit it. This offers reassurance.
 

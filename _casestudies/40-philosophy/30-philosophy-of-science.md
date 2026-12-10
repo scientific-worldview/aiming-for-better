@@ -31,7 +31,7 @@ Let's set aside the idealised image of the lone genius in a lab coat having a "E
 
 ![Popper]({{ "/assets/images/casestudies/philosophy/derby.webp" | relative_url }})
 
-**Karl Popper (1902-1994)** offered a brilliant and heroic vision of *how science should work*. He was deeply troubled by theories like _psychoanalysis_{: .warn} and _Marxism_{: .warn}, which seemed to be able to **explain everything** and *could never be proven wrong*. He argued that the *defining feature of a [scientific theory]({{ "/glossary/" | relative_url }}#theory) is not that it can be proven true, but that it can, in principle, *be proven false*.
+**Karl Popper (1902-1994)** offered a brilliant and heroic vision of *how science should work*. He was deeply troubled by theories like _psychoanalysis_{: .warn} and _Marxism_{: .warn}, which seemed to be able to **explain everything** and *could never be proven wrong*. He argued that the *defining feature* of a [scientific theory]({{ "/glossary/" | relative_url }}#theory) is **not** that it can be "proven true", but that it can, in principle, *be proven false*.
 
 - _The Principle of Falsification:_{: .bullet} A scientific statement is one that makes a risky, [testable]({{ "/guide/first-principles/testability/" | relative_url }}) prediction. "All swans are white" *is* _a scientific statement_{: .bold} because it can be definitively falsified by the discovery of a single black swan. "God has a plan" *is not* _a scientific statement_{: .bold} because *no observation could ever disprove it*.
 

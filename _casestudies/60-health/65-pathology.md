@@ -24,7 +24,7 @@ The [Evolved Brain Blueprint]({{ "/case-studies/who-we-are/brain/" | relative_ur
 
 What if such an individual descends into the abyss of extreme anti-social action? We must dare to ask the [uncomfortable questions]({{ "/glossary/" | relative_url }}#uncomfortable-truths), not to condemn, but to **comprehend the ultimate consequences** of our collective failures in social design.
 
-- What if they go out looking to commit fraud and blackmail, seeking a perverted sense of power and control over others, a twisted form of mismatch_{: .neon} of [reciprocity]({{ "/glossary/" | relative_url }}#reciprocity) where they take because they feel they were *unjustly deprived*?
+- What if they go out looking to commit fraud and blackmail, seeking a perverted sense of power and control over others, a twisted form of _mismatch_{: .warn} of [reciprocity]({{ "/glossary/" | relative_url }}#reciprocity) where they take because they feel they were *unjustly deprived*?
 
 - What if they go out looking to commit bullying and humiliation, desperately projecting their own internalized [shame]({{ "/glossary/" | relative_url }}#shame) and powerlessness onto others, seeking a fleeting sense of perverse status anxiety relief?
 

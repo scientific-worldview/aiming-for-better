@@ -1,0 +1,7 @@
+ 
+
+=== /home/johnny/aiming-for-better/_articles/30-philosophy/50-fallacies.md ===
+  Line 191: [Unbalanced _ or __ in paragraph]
+    - *“The Fallacy Detective”* by Nathaniel Bluedorn and Hans Bluedorn
+
+Done. Scanned 260 files and found 55 potential issue(s).

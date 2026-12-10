@@ -66,7 +66,7 @@ The fitness for purpose of legislative bodies—*especially their capacity to re
 
 - _Scientific literacy of legislators:_{: .bullet} Can assessments gauge scientific, statistical, and technological literacy among elected representatives, and compare that to the technical difficulty of the issues they legislate on (e.g., climate science, AI regulation, epidemiology)?
 
-- _Use of evidence in policy:_{: .bullet} Can we track how scientific reports, [empirical]({{ "/glossary/" | relative_url }}#empirical) data, and independent expert advice are integrated into policy formation, versus being selectively cited or ignored in favour of [political narratives]({{ "/case-studies/narratives/" | relative_url }}) or [ideological]({{ "/glossary/" | relative_url }}#ideology) positions*?
+- _Use of evidence in policy:_{: .bullet} Can we track how scientific reports, [empirical]({{ "/glossary/" | relative_url }}#empirical) data, and independent expert advice are integrated into policy formation, versus being selectively cited or ignored in favour of [political narratives]({{ "/case-studies/narratives/" | relative_url }}) or [ideological]({{ "/glossary/" | relative_url }}#ideology) positions?
 
 - _Outcomes of legislation:_{: .bullet} Do laws made with limited _technical input_{: .bold} produce more reactive, costly, or ineffective results compared to laws shaped by robust scientific and technical scrutiny?
 

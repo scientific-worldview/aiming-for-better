@@ -18,7 +18,7 @@ This is the birth of _pseudoscience_{: .warn}: a collection of claims, [beliefs]
 
 ![Pseudoscience]({{ "/assets/images/casestudies/ps/ps.webp" | relative_url }})
 
-This series of case studies will explore this *recurring and destructive pattern*. We will see how powerful _vested interests_{: .bold}—from colonial empires to modern therapeutic industries—have repeatedly used *the language and authority of science* not to discover truth, but to **enforce** a _narrative_{: .warn} that *serves* their own [power]({{ "/case-studies/politics/governance/power/" | relative_url }}), profit, or ideology_{: .bold}.
+This series of case studies will explore this *recurring and destructive pattern*. We will see how powerful _vested interests_{: .bold}—from colonial empires to modern therapeutic industries—have repeatedly used *the language and authority of science* not to discover truth, but to **enforce** a _narrative_{: .warn} that *serves* their own [power]({{ "/case-studies/politics/governance/power/" | relative_url }}), profit, or _ideology_{: .warn}.
 
 ---
 
@@ -34,7 +34,7 @@ Unlike a Brute Force _Lock-In_{: .neon} that relies on open violence, or a Metap
 
 - _Create a Professional Class:_{: .bullet} An [institution]({{ "/case-studies/locked-in/institutional-control/" | relative_url }}) or professional class is created whose *identity and livelihood* are _based_{: .bold} on this "scientific" narrative. This creates *a powerful vested interest*.
 
-- _Pathologise Dissent:_{: .bullet} Anyone who *questions the narrative* or points out the *flaws in the [evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) is not engaged in a scientific debate. They are branded as "unscientific", "ideologically motivated", "anti-progress", or a _"denier"_{: .bold}.
+- _Pathologise Dissent:_{: .bullet} Anyone who *questions the narrative* or points out the _flaws_{: .warn} in the [evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) is not engaged in a scientific debate. They are branded as "unscientific", "ideologically motivated", "anti-progress", or a _"denier"_{: .bold}.
  
 _The scientific process of skepticism is reframed as a moral or intellectual failing._{: .subtle}
 

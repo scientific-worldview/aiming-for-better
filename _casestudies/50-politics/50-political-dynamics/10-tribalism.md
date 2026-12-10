@@ -186,4 +186,4 @@ A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relati
 
 Ultimately, addressing political tribalism is about recognizing and deliberately counteracting one of our deepest evolutionary impulses. It requires a conscious effort to build a shared future by transcending the ancient divides, cultivating a broader sense of "us", and embracing a _universalist perspective_{: .bold} grounded in shared humanity and objective reality.
 
-_We must outgrow our tribal past to secure a shared human future.{: .mark}_
+_We must outgrow our tribal past to secure a shared human future_{: .mark}

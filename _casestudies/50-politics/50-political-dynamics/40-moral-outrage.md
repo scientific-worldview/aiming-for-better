@@ -182,4 +182,4 @@ A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relati
 
 - _Leaders Who Model Restraint:_{: .bullet} Encourage public figures and thought leaders to model *restraint* in expressing *online outrage*, to engage with *nuance*, and to resist the temptation to join _purity spirals_{: .bold}.
 
-_True justice requires nuance, not the crushing weight of a mob.{: .mark}_
+_True justice requires nuance, not the crushing weight of a mob_{: .mark}

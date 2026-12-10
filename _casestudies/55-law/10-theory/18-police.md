@@ -54,13 +54,13 @@ _And why does this failure repeat across countries, cultures, and political syst
 
 #### Prevailing Narratives
 
-We are culturally conditioned to view public safety{: .neon} almost entirely through the lens of state force and deterrence. In this view, crime is purely a moral failing to be punished, and the police are the indispensable "thin blue line" standing between civilisation and chaos.
+We are culturally conditioned to view _public safety_{: .neon} almost entirely through the lens of state force and deterrence. In this view, crime is purely a moral failing to be punished, and the police are reckoned the "indispensable" _thin blue line_{: .bold} standing between civilisation and chaos. As with every story, this must be questioned.
 
 - _More force equals more safety:_{: .bullet} We are taught to assume that increasing police budgets, expanding state powers, and deploying tougher tactics will directly correlate with lower crime rates, conveniently ignoring the complex, upstream socio-economic drivers of [human behaviour]({{ "/guide/human-history/psychology/" | relative_url }}).
 
-- _The "Bad Apple" defence:_{: .bullet} When [corruption]({{ "/case-studies/politics/bureaucratic-machine/corruption/" | relative_url }}) or abuse of power is exposed, the dominant [narrative]({{ "/case-studies/narratives/" | relative_url }}) treats it as an isolated moral failure of the individual officer, rather than a predictable symptom of an unaccountable system{: .bold}.
+- _The "Bad Apple" defence:_{: .bullet} When [corruption]({{ "/case-studies/politics/bureaucratic-machine/corruption/" | relative_url }}) or abuse of power is exposed, the dominant [narrative]({{ "/case-studies/narratives/" | relative_url }}) treats it as an isolated moral failure of the individual officer, rather than a predictable symptom of an _unaccountable system_{: .bold}.
 
-We often view the sheer volume of arrests, full prisons, and the presence of heavily equipped officers as proof of a secure, functioning society, rather than recognising them as glaring indicators of deep structural friction{: .warn} and a failure of organic, community-level social trust.
+We often view the sheer volume of arrests, full prisons, and the presence of heavily equipped officers as proof of a secure, functioning society, rather than recognising them as glaring indicators of deep structural _friction_{: .warn} and a failure of organic, community-level social trust.
 
 ---
 
@@ -72,7 +72,7 @@ Policing is *not abstract*. Its success and failure are _measurable_{: .cool}.
 
 - _Misconduct & corruption:_{: .bullet} Complaints, disciplinary records, public inquiries, prosecutions, and investigative journalism provide [objective]({{ "/guide/first-principles/intersubjective/" | relative_url }}) data. The _exposure_{: .bold} of _widespread misconduct_{: .warn} at Charing Cross police station is not anecdote — *it is* [evidence]({{ "/guide/first-principles/evidence/" | relative_url }}).
 
-- _Public trust:_{: .bullet} Surveys consistently measure trust in police across demographics. When large groups view police as **hostile** or **illegitimate**, this is a measurable* _failure of authority_{: .bold}.
+- _Public trust:_{: .bullet} Surveys consistently measure trust in police across demographics. When large groups view police as **hostile** or **illegitimate**, this is a *measurable* _failure of authority_{: .bold}.
 
 - _Crime outcomes:_{: .bullet} Increased policing *does not* automatically reduce crime. Social factors such as [poverty]({{ "/glossary/" | relative_url }}#poverty), [inequality]({{ "/case-studies/society/social-structures/wealth-and-inequality/" | relative_url }}), [education]({{ "/case-studies/society/social-structures/education/" | relative_url }}), and [mental health]({{ "/case-studies/health/mental-health/" | relative_url }}) often play a greater role, challenging the _assumption_{: .bold} that enforcement alone creates safety.
 

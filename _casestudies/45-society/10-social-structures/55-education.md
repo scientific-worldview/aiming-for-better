@@ -26,7 +26,7 @@ We will show how this approach has **measurable consequences:** _decreased engag
 
 ### Historical Perspective/Background Information
 
-Education has evolved alongside society, often reflecting _tensions_{: .warn} between [natural]({{ "/glossary/" | relative_url }}#natural) learning* and *social demands*:
+Education has evolved alongside society, often reflecting _tensions_{: .warn} between [natural]({{ "/glossary/" | relative_url }}#natural) learning and *social demands*:
 
 #### Ancestral Foraging (Hunter-Gatherers)
 

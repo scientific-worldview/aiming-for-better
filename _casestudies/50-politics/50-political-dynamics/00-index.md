@@ -74,4 +74,4 @@ In the "Political Psychology & Social Dynamics" case studies, we will take a dee
 
 This series is an invitation to look at politics with a **profoundly human understanding**. It is about understanding the deep-seated drivers of our collective behaviour, not to despair, but to *empower you* with the knowledge needed to build more _intelligent_{: .cool}, _resilient_{: .cool}, and _human-compatible_{: .neon} political systems for our shared future.
 
-_To govern the human animal, we must first understand it.{: .mark}_
+_To govern the human animal, we must first understand it_{: .mark}

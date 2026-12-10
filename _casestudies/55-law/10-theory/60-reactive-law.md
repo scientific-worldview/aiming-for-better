@@ -131,7 +131,7 @@ Reactive laws often generate secondary effects that undermine their goals:
 - Often _criminalised_{: .warn} nuisance behaviour, produced easy breaches, and sometimes _escalated_{: .warn} *rather than resolved problems*.
 
 #### Knife Crime / Gangs Legislation (UK)
-- Reactive focus on punitive enforcement and stop-and-search can disproportionately impact certain communities, erode trust, and fail to address root causes such as [deprivation]({{ "/glossary/" | relative_url }}#deprivation), exclusion, and [opportunity]({{ "/glossary/" | relative_url }}#opportunity) gaps*.
+- Reactive focus on punitive enforcement and stop-and-search can disproportionately impact certain communities, erode trust, and fail to address root causes such as [deprivation]({{ "/glossary/" | relative_url }}#deprivation), exclusion, and [opportunity]({{ "/glossary/" | relative_url }}#opportunity) gaps.
 
 #### Prohibition (US)
 - A classic case of moral [panic]({{ "/glossary/" | relative_url }}#panic) policy.

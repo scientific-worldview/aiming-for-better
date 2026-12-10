@@ -65,7 +65,7 @@ The nation-state has been both a **powerful engine** of human progress and a **c
 
 #### The Negative Consequences
 
-- _War and Nationalism:_{: .bullet} The flip side of [in-group]({{ "/case-studies/us-vs-them/" | relative_url }}) loyalty* is *out-group hostility*. The nation-state is the most effective _war-making machine_{: .warn} in [human history]({{ "/guide/human-history/" | relative_url }}). It can convince millions of ordinary people to kill or die for an *abstract symbol* like a flag or a border on a map, or narratives like "national honour" or _sovereignty_{: .neon}.
+- _War and Nationalism:_{: .bullet} The flip side of [in-group]({{ "/case-studies/us-vs-them/" | relative_url }}) loyalty is *out-group* _hostility_{: .warn}. The nation-state is the most effective _war-making machine_{: .warn} in [human history]({{ "/guide/human-history/" | relative_url }}). It can convince millions of ordinary people to kill or die for an *abstract symbol* like a flag or a border on a map, or narratives like "national honour" or _sovereignty_{: .neon}.
 
 - _Arbitrary Borders and Divided Peoples:_{: .bullet} National borders are historical accidents, often drawn by colonial powers with no regard for the ethnic, linguistic, or cultural groups on the ground. This has led to endless conflict, _ethnic cleansing_{: .warn}, and the creation of *permanent refugee populations* (e.g., the Kurds).
 
@@ -127,4 +127,4 @@ _Our loyalty must be to people, not to land; to our species, not to our state._{
 
 During World War Two, I would **not** have willingly given my life for my country. The idea is anathema, for the reasons given in the conclusion above. However, **I would have** given my life (if necessary, but hopefully not!) to **fight fascism**, one of the worst intersubjective narratives that human *ideology* has invented. Likewise, I would resist any intersubjective narrative that *does more harm than good*.
 
-_Humanity must come before the state, and people before borders.{: .mark}_
+_Humanity must come before the state, and people before borders_{: .mark}

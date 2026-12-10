@@ -62,7 +62,7 @@ How can law be justified in a way that _limits arbitrary power_{: .cool} and pro
 #### The Stated Goals
 
 - To establish standards above rulers and states.
-- To justify resistance to* _unjust laws_{: .warn}.
+- To justify resistance to _unjust laws_{: .warn}.
 - To define rights that cannot be revoked by authority.
 
 #### The Common Assumptions

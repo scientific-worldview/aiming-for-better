@@ -87,7 +87,7 @@ _Only Evidence Matters:_{: .cool} We must reject arguments from [authority]({{ "
 
 We can [test]({{ "/guide/first-principles/testability/" | relative_url }}) the competing claims against the historical and contemporary record.
 
-- _The Claim for Surveillance:_{: .bullet} *"We need access to data to prevent serious harm".
+- _The Claim for Surveillance:_{: .bullet} "We need access to data to prevent serious harm".
 
   - _Evidence (The EncroChat Takedown):_{: .bullet} In 2020, law enforcement infiltrated an encrypted network used by organized crime. The operation led to thousands of arrests and the disruption of violent plots. This is a clear, objective example of targeted surveillance (on a system known to be used for illicit activity) producing a positive outcome in preventing physical harm.
 

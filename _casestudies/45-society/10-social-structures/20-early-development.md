@@ -48,7 +48,7 @@ Extended childhood evolved alongside [alloparenting]({{ "/glossary/" | relative_
 - _Learning Through Play:_{: .bullet} Knowledge was acquired primarily through [unstructured play]({{ "/case-studies/mismatches/play/" | relative_url }}), observation, and *gradual participation* in adult life.
 - _Outcome:_{: .bullet} High learning efficiency, reduced parental strain, and rich developmental environments.
 
-_Education in these societies was immersive, social, and experiential — not abstract or classroom-based, but no less sophisticated.__{: .subtle}
+_Education in these societies was immersive, social, and experiential — not abstract or classroom-based, but no less sophisticated._{: .subtle}
 
 #### Agricultural Societies
 

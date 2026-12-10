@@ -129,7 +129,7 @@ _The challenge is not to eliminate all institutions, but to make them smaller, s
 
 - _Good Intentions Are Not Enough:_{: .bullet} The virtuous aims of state institutions do not inoculate them against the systemic failures inherent in their design. A [scientific worldview]({{ "/glossary/" | relative_url }}#scientific-worldview) demands *a focus on measurable outcomes*, not just noble aspirations.
 
-_Systemic failures inherent in their design must be acknowledged and addressed._ {: .mark}
+_Systemic failures inherent in their design must be acknowledged and addressed._{: .mark}
 
 A truly rational, evidence-based approach to governance would acknowledge these realities and move beyond the simplistic ideal of a perfectly rational bureaucracy or the utopian dream of its complete abolition. Instead, it would focus on _radical, iterative redesign_{: .cool}:
 

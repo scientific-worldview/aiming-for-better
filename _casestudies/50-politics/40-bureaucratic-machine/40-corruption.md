@@ -188,4 +188,4 @@ A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relati
 
 Ultimately, countering corruption is an ongoing battle to design systems that are resilient to the predictable frailties of human nature. It requires not just moral condemnation, but a rigorous, evidence-based commitment to *transparency*, *accountability*, and the continuous reinforcement of institutional integrity.
 
-_A system without transparency is a machine designed for corruption.{: .mark}_
+_A system without transparency is a machine designed for corruption_{: .mark}

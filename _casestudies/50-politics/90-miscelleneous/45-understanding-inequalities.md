@@ -131,4 +131,4 @@ The evidence suggests a _pragmatic path forward_{: .cool}:
 
 _Our goal should not be to enforce an unnatural equality of outcome, which history has proven is disastrous._{: .mark} It should be to create a society where everyone has a genuine [opportunity]({{ "/glossary/" | relative_url }}#opportunity) to live a dignified and fulfilling life. We must use the tools of science and evidence to manage the system, ensuring that the fruits of progress are shared broadly, not hoarded by a few.
 
-_Pragmatic systems must balance the engine of growth with a dignified floor for all humanity.{: .mark}_
+_Pragmatic systems must balance the engine of growth with a dignified floor for all humanity_{: .mark}

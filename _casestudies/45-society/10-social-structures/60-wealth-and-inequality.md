@@ -108,7 +108,7 @@ The impact of inequality can be empirically measured:
 
 - _Economics & Sociology:_{: .bullet} Countries with higher inequality often have *lower social mobility*, **more crime**, and *reduced trust*.
 
-- _Behavioural Experiments:_{: .bullet} Humans dislike unfair distributions even at *personal cost*, revealing [innate]({{ "/glossary/" | relative_url }}#innate) preferences for equity*.
+- _Behavioural Experiments:_{: .bullet} Humans dislike unfair distributions even at *personal cost*, revealing [innate]({{ "/glossary/" | relative_url }}#innate) preferences for _equity_{: .cool}.
 
 - _Historical Analysis:_{: .bullet} Periods of rising inequality correlate with *social tension and instability*.
 
