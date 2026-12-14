@@ -12,7 +12,7 @@ tags: [Evidence, Authority, Biases, Narratives, Rational, Rules, Status, Beliefs
 
 ### The Courtroom Drama: Human Biases on Trial
 
-*Walk into any courtroom* and you are met with _ritual_{: .neon} and [authority]({{ "/glossary/" | relative_url }}#authority): robed judges, formal language, [strict rules]({{ "/glossary/" | relative_url }}#rules), and the promise that truth will be uncovered through reasoned debate. The modern legal system presents itself as _objective and impartial_{: .cool}. Lady [Justice]({{ "/glossary/" | relative_url }}#justice-and-injustice)s blindfold is meant to reassure us that *personal identity, emotion, and prejudice* have no place in the process.
+*Walk into any courtroom* and you are met with _ritual_{: .neon} and [authority]({{ "/glossary/" | relative_url }}#authority): robed judges, formal language, [strict rules]({{ "/glossary/" | relative_url }}#rules), and the promise that truth will be uncovered through reasoned debate. The modern legal system presents itself as _objective and impartial_{: .cool}. Lady [Justice's]({{ "/glossary/" | relative_url }}#justice-and-injustice) blindfold is meant to reassure us that *personal identity, emotion, and prejudice* have no place in the process.
 
 _This story is comforting — and often misleading._{: .subtle}
 
@@ -140,14 +140,14 @@ _Lady Justice’s blindfold does not remove bias. It hides it_{: .mark} — from
 
 If justice truly matters, then *understanding how it fails is not optional*.
 
-The greatest weakness of the courtroom is *not* [corruption]({{ "/case-studies/politics/bureaucratic-machine/corruption/" | relative_url }}) *or bad intent*. *It is the unexamined assumption that humans can be neutral simply because we ask them to be.*
+The greatest weakness of the courtroom is *not* [corruption]({{ "/case-studies/politics/bureaucratic-machine/corruption/" | relative_url }}) *or bad intent*. It is the _unexamined assumption that humans can be neutral simply because we ask them to be_{: .mark}.
 
-A scientific approach does not abandon justice — it takes it seriously enough to _redesign systems_{: .cool} *around how minds actually work*.
+A scientific approach does not abandon justice — it takes it seriously enough to _redesign systems_{: .cool} around *how minds actually work*.
 
-That means *acknowledging bias*, *measuring it*, and _building legal processes_{: .cool} *that reduce its impact* rather than pretending it does not exist.
+That means *acknowledging bias*, *measuring it*, and _building legal processes_{: .cool} that *reduce its impact* rather than _pretending_{: .warn} it does not exist.
 
 _Justice will not improve by insisting we are impartial._{: .subtle}
 
-It will improve when we finally *stop expecting humans to behave like machines* — and _design impartial institutions_{: .cool} *that compensate for that reality* to replace the self-serving institutions that currently exist.
+It will improve when we finally *stop expecting humans to behave like machines* — and _design impartial institutions_{: .cool} that *compensate for that reality* to replace the self-serving institutions that currently exist.
 
 _True impartiality requires designing systems that actively acknowledge human fallibility._{: .mark}

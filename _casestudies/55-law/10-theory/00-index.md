@@ -58,7 +58,7 @@ Child migration schemes (UK to Australia, Canada, etc.): From the *17th century*
 
 #### Vagrancy Laws / Poor Laws (UK & US Historical)
 
-Laws criminalizing [poverty]({{ "/glossary/" | relative_url }}#poverty) and homelessness: Historically, laws made it *illegal to be poor*, *unemployed*, or *homeless*, often leading to *forced labour*, *imprisonment*, or *severe penalties*. These laws reflected a [Moral Outrage]({{ "/case-studies/politics/political-dynamics/moral-outrage/" | relative_url }}) Imperative Lock-In" against poverty, rather than *addressing its systemic causes*, effectively *punishing individuals* for *economic conditions*.
+Laws criminalizing [poverty]({{ "/glossary/" | relative_url }}#poverty) and homelessness: Historically, laws made it *illegal to be poor*, *unemployed*, or *homeless*, often leading to *forced labour*, *imprisonment*, or *severe penalties*. These laws reflected a [Moral Outrage]({{ "/case-studies/politics/political-dynamics/moral-outrage/" | relative_url }}) Imperative Lock-In against poverty, rather than *addressing its systemic causes*, effectively *punishing individuals* for *economic conditions*.
 
 #### Blasphemy Laws (Historical UK, and still in some countries)
 

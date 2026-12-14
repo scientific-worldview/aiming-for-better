@@ -39,7 +39,7 @@ _Humanism_{: .neon} trusts in the methods of science as the *most reliable way* 
 
 #### 2. The Goal is Human (and Sentient) Flourishing
 
-If there is no divine plan or *cosmic purpose*, then what is the goal of a good life or a just society? Humanism provides a clear, _this-worldly answer_{: .bold}: to _suffering_{: .warn} and *maximise the potential for* [flourishing]({{ "/glossary/" | relative_url }}#human-flourishing).
+If there is no divine plan or *cosmic purpose*, then what is the goal of a good life or a just society? Humanism provides a clear, _this-worldly answer_{: .bold}: to reduce _suffering_{: .warn} and *maximise the potential for* [flourishing]({{ "/glossary/" | relative_url }}#human-flourishing).
 
 - _Morality is Human-Made:_{: .bullet} Ethics is not derived from a divine commandment, but is a _human invention_{: .bold} designed to help us live well together. Moral [rules]({{ "/glossary/" | relative_url }}#rules) are not absolute; they are tools that must be judged by their real-world consequences on [well-being]({{ "/glossary/" | relative_url }}#wellbeing).
 

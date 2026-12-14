@@ -18,7 +18,7 @@ This is the exact dynamic of modern industrial society. By deleting [the "clan"]
 
 ![Treating Symptoms]({{ "/assets/images/casestudies/society/treating-symptoms.webp" | relative_url }})
 
-This case study examines the _Patchwork Economy_{: .bold}. We will explore how the breakdown of tribal architecture spawned self-perpetuating, multi-billion-pound industries—from the [punishment sector]({{ "/case-studies/locked-in/crime-control/" | relative_url }}) to the charity complex—designed to treat the bleeding [symptoms]({{ "/case-studies/society/normal-living/treating-symptoms/" | relative_url }}) of our [evolutionary mismatch]({{ "/case-studies/mismatches/" | relative_url }}), while _entirely ignoring the root cause_{: .mark}. See [Glossary: treating stymptoms]({{ "/glossary/" | relative_url }}#treating-symptoms)
+This case study examines the _Patchwork Economy_{: .bold}. We will explore how the breakdown of tribal architecture spawned self-perpetuating, multi-billion-pound industries—from the [punishment sector]({{ "/case-studies/locked-in/crime-control/" | relative_url }}) to the charity complex—designed to treat the bleeding [symptoms]({{ "/case-studies/society/normal-living/treating-symptoms/" | relative_url }}) of our [evolutionary mismatch]({{ "/case-studies/mismatches/" | relative_url }}), while _entirely ignoring the root cause_{: .mark}. See [Glossary: treating symptoms]({{ "/glossary/" | relative_url }}#treating-symptoms)
 
 ---
 

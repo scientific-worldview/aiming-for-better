@@ -106,8 +106,8 @@ It demonstrates a *principle that applies to many topics* we discuss throughout 
 
 Just as our bodies suffer when fed a diet we are not designed for, so our minds and societies suffer when:
 
-- forced into [social structures]({{ "({{ "/case-studies/society/social-structures/the-clan/" | relative_url }})" | relative_url }}) we are not designed for
-- forced into [classroom conformity]({{ "({{ "/case-studies/society/social-structures/education/" | relative_url }})" | relative_url }})
+- forced into [social structures]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}) we are not designed for
+- forced into [classroom conformity]({{ "/case-studies/society/social-structures/education/" | relative_url }})
 - experience [poor mental health]({{ "/case-studies/mismatches/social-animal/" | relative_url }}) caused by 'normal' overriding 'natural'.
 - have our [tribal instincts]({{ "/case-studies/us-vs-them/" | relative_url }}) hijacked by media, politicians and other [propaganda]({{ "/guide/human-history/propaganda/" | relative_url }})
 

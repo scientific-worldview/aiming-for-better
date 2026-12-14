@@ -29,7 +29,7 @@ _Nietzsche's work is not a system, but a lightning strike_{: .mark}—*a devasta
 
 Nietzsche's first task was _demolition_{: .warn}. He saw 2,000 years of Western morality as *a prison for the human spirit* and sought to tear it down.
 
-- _Master vs. Slave Morality:_{: .bullet} As we've explored, this was his primary _diagnostic tool_{: .bold}. He Persian argued that the dominant "Good vs. Evil" morality of the West was not a timeless truth, but a specific, historical invention—a "slave revolt in morals". It was a system created by the weak and oppressed to restrain the strong; elevating pity, humility, and safety to the highest virtues while demonizing the noble virtues of pride, ambition, and power.
+- _Master vs. Slave Morality:_{: .bullet} As we've explored, this was his primary _diagnostic tool_{: .bold}. He argued that the dominant "Good vs. Evil" morality of the West was not a timeless truth, but a specific, historical invention—a "slave revolt in morals". It was a system created by the weak and oppressed to restrain the strong; elevating pity, humility, and safety to the highest virtues while demonizing the noble virtues of pride, ambition, and power.
 
 - _The Death of God:_{: .bullet} Nietzsche's most famous proclamation was not a celebratory cry of atheism; it was a _terrifying diagnosis_{: .warn}. He saw that the metaphysical foundation for Western morality—the Christian [narrative]({{ "/case-studies/narratives/" | relative_url }})—had become unbelievable to the modern mind. God was "dead", and with him, the entire basis for our concepts of "Good and Evil" had collapsed. We were now adrift in a meaningless cosmos, a state he called _nihilism_{: .warn}.
 

@@ -65,7 +65,7 @@ For over 99.5% of our history, the human mind was adapted to a specific environm
 
 - _Constant Social Connection:_{: .bullet} You were rarely alone. You were embedded in a tight-knit, high-trust _kin-group_{: .bold} that provided constant support.
 - _Purposeful Work:_{: .bullet} Your daily activities were directly linked to your [survival]({{ "/glossary/" | relative_url }}#survival) and the well-being of your group.
-- _Physical Activity:_{: .bullet} Life was physically demanding, a [natural]({{ "/glossary/" | relative_url }}#natural) *natural antidepressant*.
+- _Physical Activity:_{: .bullet} Life was physically demanding, a [natural]({{ "/glossary/" | relative_url }}#natural) *antidepressant*.
 - _Time in Nature:_{: .bullet} You lived in and were deeply connected to the natural world.
 - _Clear Social Standing:_{: .bullet} Your status and sense of belonging were clear and stable.
 

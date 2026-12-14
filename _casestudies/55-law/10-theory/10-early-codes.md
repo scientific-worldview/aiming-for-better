@@ -16,7 +16,7 @@ Following our exploration of the primal roots of fairness and retribution, we no
 
 Beginning around **10,000 BCE**, this shift fundamentally changed how [justice]({{ "/glossary/" | relative_url }}#justice-and-injustice) was organised and enforced. As populations grew *beyond the limits* of personal familiarity and informal social pressure, societies required explicit, written [rules]({{ "/glossary/" | relative_url }}#rules) to maintain order. Early legal codes—from Mesopotamia to later empires—represent humanity’s first _large-scale attempt_{: .cool} to formalise governance.
 
-These codes are often celebrated as *milestones* of [civilisation]({{ "/glossary/" | relative_url }}#civilisations),” credited with bringing order out of chaos and laying the groundwork for modern law. While they did succeed in _stabilising large societies_{: .cool}, their existence did not automatically mean *justice*, *fairness*, or *moral progress* for everyone.
+These codes are often celebrated as *milestones* of [civilisation]({{ "/glossary/" | relative_url }}#civilisations), credited with bringing order out of chaos and laying the groundwork for modern law. While they did succeed in _stabilising large societies_{: .cool}, their existence did not automatically mean *justice*, *fairness*, or *moral progress* for everyone.
 
 ![Emergent Law]({{ "/assets/images/casestudies/law/emergence.webp" | relative_url }})
 
@@ -49,7 +49,7 @@ The emergence of formal law is *inseparable* from the consequences of the _Neoli
   - _Draconian Laws (7th century BCE):_{: .bullet} Exemplified extreme _state-enforced punishment_{: .warn}.
   - _Roman Law:_{: .bullet} Developed a complex legal system that *heavily influenced* Western traditions, while reinforcing distinctions of [status]({{ "/case-studies/society/sociology/status/" | relative_url }}) and citizenship.
 
-_These codes were not neutral rulebooks._{: .mark} *They were tools designed to manage population size, wealth, and hierarchy—often sacrificing individual* [freedom]({{ "/glossary/" | relative_url }}#autonomy) *and equality to achieve stability.*
+_These codes were not neutral rulebooks._{: .mark} They were tools designed to manage population size, wealth, and hierarchy—often *sacrificing* individual [freedom]({{ "/glossary/" | relative_url }}#autonomy) and _equality_{: .cool} to achieve stability.
 
 ---
 

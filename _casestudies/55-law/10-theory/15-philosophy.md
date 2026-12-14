@@ -22,7 +22,7 @@ From ancient Greek philosophy through medieval theology and into the Enlightenme
 
 The prevailing [narrative]({{ "/case-studies/narratives/" | relative_url }}) presents this shift as a *moral breakthrough* — the foundation of human [rights]({{ "/case-studies/politics/governance/rights/" | relative_url }}), dignity, and [freedom]({{ "/glossary/" | relative_url }}#autonomy). And historically, these ideas *did* play a *crucial role* in challenging _absolute power_{: .bold}.
 
-From a [scientific worldview]({{ "/glossary/" | relative_url }}#scientific-worldview), however, Natural Law represents something *more ambiguous*: a *powerful attempt* to move beyond *raw authority*, but one that *often replaced* [observable evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) *with* [abstract certainty]({{ "/glossary/" | relative_url }}#certainty). *While it helped humanity articulate higher ideals, it frequently grounded those ideals in assumptions that were difficult — or impossible — to* [test]({{ "/guide/first-principles/testability/" | relative_url }}).
+From a [scientific worldview]({{ "/glossary/" | relative_url }}#scientific-worldview), however, Natural Law represents something *more ambiguous*: a *powerful attempt* to move beyond *raw authority*, but one that *often replaced* [observable evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) *with* [abstract certainty]({{ "/glossary/" | relative_url }}#certainty). While it helped humanity articulate *higher ideals*, it frequently grounded those ideals in _assumptions_{: .warn} that were difficult — or impossible — to [test]({{ "/guide/first-principles/testability/" | relative_url }}).
 
 ---
 
