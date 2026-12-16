@@ -6,7 +6,7 @@ author: "October Talisman"
 tags: [Politics, Scientific-Worldview, Epistemology, Falsifiability, History of Science, Human Flourishing]
 ---
 
-### Waiting for Politics to Grow Up: From Intersubjective Stories to Objective Science
+### Replaing Point-Scoring: From Intersubjective Stories to Objective Science
 
 Most mature disciplines share a recognisable *watershed moment*: the point where practitioners **abandoned** comforting myths, authority, and intuition in favour of _measurement_{: .cool}, [testability]({{ "/guide/First-Principles/testability" | relative_url }}), and objective [evidence]({{ "/guide/First-Principles/evidence" | relative_url }}). Yet even after crossing that threshold, human [institutions]({{ "/case-studies/politics/bureaucratic-machine/state-institutions/" | relative_url }}) routinely *cling* to _comfortable nonsense_{: .warn}—and politics has barely stepped up to the starting line.
 
@@ -42,7 +42,7 @@ _Human tribalism resists evidence wherever status is on the line._{: .subtle}
 
 ### The Great Holdout: Politics in the Pre-Scientific Playground
 
-If medicine still struggles to **purge** institutional dogma despite having the scientific method at its core, _politics operates almost entirely without one_{: .mark}. Politics remains overwhelmingly [intersubjective]({{ "/guide/First-Principles/intersubjective" | relative_url }})—governed by shared fictions, tribal loyalties, and rhetorical theatre rather than _objective appraisal_{: .cool}.
+If medicine still struggles to **purge** institutional dogma despite having the scientific method at its core, _politics operates almost entirely without one_{: .mark}. Politics remains overwhelmingly [intersubjective]({{ "/guide/first-principles/intersubjective" | relative_url }})—governed by shared fictions, tribal loyalties, and rhetorical theatre rather than _objective appraisal_{: .cool}.
 
 As Prime Minister Andy Burnham candidly acknowledged on television, mainstream party politics is overwhelmingly driven by **adversarial point-scoring** rather than *solving society’s problems* or *advancing human flourishing*. Anyone watching Prime Minister’s Questions sees the exact opposite of a scientific seminar. _In science, discovering that your hypothesis is wrong is a triumph because it moves you closer to truth_{: .mark}; in parliamentary politics, admitting that a policy failed is treated as a fatal weakness to be exploited by the opposition.
 
