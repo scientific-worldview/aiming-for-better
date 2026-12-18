@@ -4,6 +4,7 @@ title:  "Waiting for Politics to Grow Up"
 description: "Most disciplines eventually abandon comforting myths for objective measurement. Why does politics still refuse to grow up?"
 author: "October Talisman"
 tags: [Politics, Scientific-Worldview, Epistemology, Falsifiability, History of Science, Human Flourishing]
+author: "October Talisman"
 ---
 
 ### Replaing Point-Scoring: From Intersubjective Stories to Objective Science

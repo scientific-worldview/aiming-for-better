@@ -385,23 +385,64 @@ blockquote {
 }
 
 table {
+  --table-bg: #121212;        // Match your page's main background color
+  --table-stripe-bg: #1e1e1e; // Slightly offset shade for header & zebra rows
+
+  display: block;
   width: 100%;
-  border-collapse: collapse;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: separate;
+  border-spacing: 0;
   margin: 1em 0;
   color: rgba(228, 66, 228, 0.8);
+
   i {
     color: rgba(221, 66, 27, 0.8);
   }
 }
 
-table, th, td {
-  border: 1px solid #ccc;
-}
-
-th, td {
+th,
+td {
+  min-width: 120px;
   padding: 8px;
   text-align: left;
-  
+  vertical-align: top;
+  background-color: var(--table-bg);
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+// Outer top border (replaces border-collapse: collapse)
+thead:first-child tr:first-child th,
+tbody:first-child tr:first-child th,
+tbody:first-child tr:first-child td,
+table > tr:first-child th,
+table > tr:first-child td {
+  border-top: 1px solid #ccc;
+}
+
+// Sticky first column with outer left border and 2px divider
+th:first-child,
+td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  border-left: 1px solid #ccc;
+  border-right: 2px solid #ccc;
+}
+
+// Header row styling
+thead th {
+  font-weight: 700;
+  background-color: var(--table-stripe-bg);
+  border-bottom: 2px solid #ccc;
+}
+
+// Alternating zebra-stripe rows (including the sticky first cell)
+tbody tr:nth-child(even) td {
+  background-color: var(--table-stripe-bg);
 }
 
 /* =========================================================================

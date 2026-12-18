@@ -67,7 +67,7 @@ _Ideas have consequences!_{: .subtle}
 
 While Plato's theory was a tool for intellectual inquiry, its *influence was profound* and often _problematic_{: .warn}.
 
-- _The Foundation for Religious Dogma:_{: .bullet} The idea of a perfect, eternal, non-physical world and an imperfect, corrupt, material world *was a gift to [religious]({{ "/glossary/" | relative_url }}#religion) metaphysics*. Neo-Platonism was a crucial bridge between Greek philosophy and early Christian theology. It provided a sophisticated philosophical justification for _devaluing_{: .warn} the real, observable world ("the world of shadows") in favour of an _imagined_{: .warn}, *"perfec afterlife"* ("the world of Forms").
+- _The Foundation for Religious Dogma:_{: .bullet} The idea of a perfect, eternal, non-physical world and an imperfect, corrupt, material world *was a gift to [religious]({{ "/glossary/" | relative_url }}#religion) metaphysics*. Neo-Platonism was a crucial bridge between Greek philosophy and early Christian theology. It provided a sophisticated philosophical justification for _devaluing_{: .warn} the real, observable world ("the world of shadows") in favour of an _imagined_{: .warn}, *"perfect afterlife"* ("the world of Forms").
 
 - _A Justification for Authoritarianism:_{: .bullet} In The Republic, Plato argued that only philosophers who could "see" the perfect Forms were fit to rule. This created a powerful justification for _a totalitarian state_{: .bold} ruled by an intellectual elite who claimed to have access to a higher truth. This is the ultimate _"we know what's best for you" argument_{: .mark}.
 
