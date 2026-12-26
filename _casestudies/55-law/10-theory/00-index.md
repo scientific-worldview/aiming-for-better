@@ -12,7 +12,7 @@ tags: [Laws, Evidence, Tradition, Eugenics, Rights, Sacred, Beliefs, Biases, Cul
 
 ### Law & Justice: An Evidence-Based Overhaul
 
-Welcome to a *radical departure from* _conventional thought_{: .bold}. In this pivotal series, *Law & Justice: An* _Evidence-Based_{: .cool} *Overhaul*, we confront one of humanity's *oldest and most revered institutions* with the unyielding lens of the [scientific worldview]({{ "/glossary/" | relative_url }}#scientific-worldview). For millennia, law has been treated as something almost [sacred]({{ "/glossary/" | relative_url }}#sacred)—an embodiment of [tradition]({{ "/glossary/" | relative_url }}#tradition), divine will, or [democratic]({{ "/case-studies/politics/democracy/" | relative_url }}) [consensus]({{ "/glossary/" | relative_url }}#consensus)—deserving of *automatic respect* and *unquestioning adherence*.
+Welcome to a *radical departure from* _conventional thought_{: .bold}. In this pivotal series, *Law & Justice: An* _Evidence-Based_{: .cool} *Overhaul*, we confront one of post-[transition]({{ "/guide/Human-History/agricultural-transition" | relative_url }}) humanity's *oldest and most revered institutions* with the unyielding lens of the [scientific worldview]({{ "/glossary/" | relative_url }}#scientific-worldview). For millennia, law has been treated as something almost [sacred]({{ "/glossary/" | relative_url }}#sacred)—an embodiment of [tradition]({{ "/glossary/" | relative_url }}#tradition), divine will, or [democratic]({{ "/case-studies/politics/democracy/" | relative_url }}) [consensus]({{ "/glossary/" | relative_url }}#consensus)—deserving of *automatic respect* and *unquestioning adherence*.
 
 ![Law]({{ "/assets/images/casestudies/law/lawass.webp" | relative_url }})
 

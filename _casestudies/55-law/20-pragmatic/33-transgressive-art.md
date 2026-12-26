@@ -196,7 +196,7 @@ Setting aside disgust and dogma, what actually happens in the real world under p
 
 - _Genuine Discomfort and Exposure to Offensive Ideas:_{: .bullet} People encounter themes that anger, sicken, or disturb them—including cruelty, blasphemy, sexual extremity, and bleak nihilism—without the state intervening to spare their feelings.
 - _Occasional Misreading of Dark Satire:_{: .bullet} A minority of readers will inevitably misinterpret fictional antiheroes or take brutal satire at face value, as seen around works like *Fight Club* and *American Psycho*.
-- _Ongoing Need for Practical Age-Gating:_{: .bullet} Unrestricted adult availability requires robust, proportionate boundaries—clear labelling, content warnings, parental oversight, and retail age controls—so young children are not casually exposed to adult material.
+- _Ongoing Need for Practical Age-Gating:_{: .bullet} Unrestricted adult availability requires robust, proportionate boundaries—clear labelling, content warnings, clan oversight, and retail age controls—so young children are not casually exposed to distressing material.
 - _Preservation of the Thought–Action Boundary:_{: .bullet} Keeping fiction legal anchors criminal justice to its only defensible foundation: punishing *real harm to real people*, never policing private imagination.
 - _Immunity Against Weaponised Morality:_{: .bullet} Removing "obscenity" and "moral corruption" from the state’s toolkit denies future regimes one of history’s favourite excuses for persecuting dissenters, scientists, and minorities.
 - _Cultural and Psychological Maturity:_{: .bullet} Adult readers retain a safe, legal space to examine humanity’s worst impulses honestly—reducing hypocrisy and strengthening critical thinking rather than rewarding [conformity]({{ "/glossary/" | relative_url }}#conformity).
@@ -213,7 +213,7 @@ Just as privacy is not a luxury but the space where private thought survives, fr
 
 ### Therefore, the conclusion must be this
 
-- **Criminal law must intervene strictly at real-world harm, never at adult discomfort or taboo imagination.** Objective legal boundaries belong at:
+- **Criminal law must intervene strictly at real-world harm, never at discomfort or taboo imagination.** Objective legal boundaries belong at:
   - *Harm in production* — coercing, injuring, or exploiting an actual person to create a work.
   - *Credible, direct incitement or operational instruction* for imminent violence or abuse.
   - *Deliberate, targeted distribution of explicit adult material to minors* — solved through proportionate age-gating and labelling, never by banning adults from owning a book.

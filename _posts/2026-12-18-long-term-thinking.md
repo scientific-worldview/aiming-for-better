@@ -32,7 +32,7 @@ Realigning civilisation with our biology starts with physical architecture. Over
 
 ### Institutions: Do We Really Need Them?
 
-As soon as we look at society from [first principles]({{ "/guide/first-principles/" | relative_url }}), an awkward barrier appears: the sheer number of established agencies _whose survival depends on our problems remaining_{: .mark} _unsolved_{: .warn}. We explore these self-perpetuating dynamics in detail in our [Lock-Ins](/aiming-for-better/case-studies/locked-in/) and ["Professional" Lock-In](/aiming-for-better/case-studies/locked-in/institutional-control/) case studies, but the short version is straightforward—when an organisation gains funding, jobs, prestige, and public legitimacy from managing a specific crisis, _genuinely eradicating that crisis threatens the organisation's livelihood_{: .mark}.
+As soon as we look at society from [first principles]({{ "/guide/first-principles/" | relative_url }}), an awkward barrier appears: the sheer number of established agencies _whose survival depends on our problems remaining_{: .mark} _unsolved_{: .warn}. We explore these self-perpetuating dynamics in detail in our [Lock-Ins](/case-studies/locked-in/) and ["Professional" Lock-In](/case-studies/locked-in/institutional-control/) case studies, but the short version is straightforward—when an organisation gains funding, jobs, prestige, and public legitimacy from managing a specific crisis, _genuinely eradicating that crisis threatens the organisation's livelihood_{: .mark}.
 
 That forces an honest inventory of which modern bodies actually serve human wellbeing and which merely paper over structural mismatches:
 
