@@ -70,7 +70,7 @@ These assumptions feel deeply rooted in our culture, _but they directly contradi
 
 #### Testability
 
-Once we clear our precoceptions, we then embark upon research (see final paragraphs for more actual research):
+Once we clear our preconceptions, we then embark upon research (see final paragraphs for more actual research):
 
 - _Neurological Imaging:_{: .bullet} fMRI scans can demonstrably measure the stunted development of the prefrontal cortex (impulse control) and the hyper-activation of the amygdala (threat detection) in trauma survivors.
   
