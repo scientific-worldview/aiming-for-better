@@ -1,7 +1,25 @@
 <nav class="navbar">
   <div class="nav-container">
-    <a href="{{ '/' | relative_url }}" class="logo">{{ site.title }}</a>
-    
+    <a href="{{ '/' | relative_url }}" class="logo" aria-label="{{ site.title }}">
+      <svg class="logo-mark" width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Globe meridians and latitude lines -->
+        <circle cx="20" cy="20" r="10.5" stroke="currentColor" stroke-width="1.6" />
+        <ellipse cx="20" cy="20" rx="5" ry="10.5" stroke="currentColor" stroke-width="1.2" opacity="0.85" />
+        <line x1="9.5" y1="20" x2="30.5" y2="20" stroke="currentColor" stroke-width="1.2" opacity="0.85" />
+        <line x1="11.1" y1="14.5" x2="28.9" y2="14.5" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+        <line x1="11.1" y1="25.5" x2="28.9" y2="25.5" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+
+        <!-- Intersecting orbital rings & electron nodes -->
+        <g class="logo-orbits">
+          <ellipse cx="20" cy="20" rx="18" ry="6.8" transform="rotate(-32 20 20)" stroke="#00B4D8" stroke-width="1.6" />
+          <ellipse cx="20" cy="20" rx="18" ry="6.8" transform="rotate(32 20 20)" stroke="#1D4ED8" stroke-width="1.6" />
+          <circle cx="35.3" cy="10.5" r="2.2" fill="#F59E0B" />
+          <circle cx="4.7" cy="29.5" r="2" fill="#00B4D8" />
+        </g>
+      </svg>
+      <span class="logo-text">{{ site.title }}</span>
+    </a>
+
     <div class="visual-controls">
       <button id="btn-shuffle" class="control-btn" aria-label="Shuffle Background" title="Shuffle Background" onclick="window.shuffleBackground()">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -20,21 +38,21 @@
         </svg>
       </button>
     </div>
-    
+
     <div class="hamburger" onclick="toggleMobileMenu()">
       <span></span>
       <span></span>
       <span></span>
     </div>
-    
+
     <ul class="nav-links">
-      
       <li><a href="{{ '/guide/' | relative_url }}" {% if page.url contains '/guide/' %}class="active"{% endif %}>Clear Thinking Guide</a></li>
       <li><a href="{{ '/case-studies/' | relative_url }}" {% if page.url contains '/case-studies/' %}class="active"{% endif %}>Case Studies</a></li>
       <li><a href="{{ '/posts/' | relative_url }}" {% if page.url contains '/posts/' or layout == 'post' %}class="active"{% endif %}>Blog Posts</a></li>
       <li><a href="{{ '/articles/' | relative_url }}" {% if page.url contains '/articles/' %}class="active"{% endif %}>Site Articles</a></li>
       <li class="dropdown">
-        <a href="#" class="dropbtn">More &#9662</a> <ul class="dropdown-content">
+        <a href="#" class="dropbtn">More &#9662;</a>
+        <ul class="dropdown-content">
           <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a></li>
           <li><a href="{{ '/mission-statement/' | relative_url }}" {% if page.url == '/mission-statement/' %}class="active"{% endif %}>Mission Statement</a></li>
           <li><a href="{{ '/vision/' | relative_url }}" {% if page.url == '/vision/' %}class="active"{% endif %}>Vision</a></li>
@@ -46,54 +64,57 @@
           <li><a href="{{ '/contact/' | relative_url }}" {% if page.url == '/contact/' %}class="active"{% endif %}>Contact</a></li>
           <li><a href="{{ '/help/' | relative_url }}" {% if page.url == '/help/' %}class="active"{% endif %}>Help</a></li>
         </ul>
-      </li>  
+      </li>
     </ul>
-    
-    <div class="mobile-nav-overlay" id="mobileNavOverlay">
-      <div class="mobile-nav-content">
-        <div class="mobile-nav-tabs">
-          <button class="tab-button active" data-tab-name="main">Main Menu</button>
-          <button class="tab-button" id="sectionTabButton" data-tab-name="section">Thinking Guide</button>
-        </div>
+  </div> <!-- /.nav-container -->
+
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <!-- keep your existing mobile-nav-overlay markup here -->
+    <div class="mobile-nav-content">
+      <div class="mobile-nav-tabs">
+        <button class="tab-button active" data-tab-name="main">Main Menu</button>
+        <button class="tab-button" id="sectionTabButton" data-tab-name="section">Thinking Guide</button>
+      </div>
         
-        <div class="mobile-tab-content">
-          <div class="tab-pane active" id="mainTab">
-            <ul class="mobile-nav-links">
-              <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a></li>
-              <li><a href="#" data-tab-switcher="guide" data-tab-text="Clear Thinking Guide">Thinking Guide</a></li>
-              <li><a href="{{ '/case-studies/' | relative_url }}" {% if page.url contains '/case-studies/' %}class="active"{% endif %}>Case Studies</a></li>
-              <li><a href="#" data-tab-switcher="articles" data-tab-text="Collected Articles">Site Articles</a></li>
-              <li><a href="{{ '/posts/' | relative_url }}" {% if page.url contains '/posts/' or layout == 'post' %}class="active"{% endif %}>Blog Posts</a></li>
-              <li><a href="{{ '/mission-statement/' | relative_url }}" {% if page.url == '/mission-statement/' %}class="active"{% endif %}>Mission Statement</a></li>
-              <li><a href="{{ '/vision/' | relative_url }}" {% if page.url == '/vision/' %}class="active"{% endif %}>Vision</a></li>
-              <li><a href="{{ '/settings/' | relative_url }}" {% if page.url == '/settings/' %}class="active"{% endif %}>Settings</a></li>
-              <li><a href="{{ '/artificial-intelligence/' | relative_url }}" {% if page.url == '/artificial-intelligence/' %}class="active"{% endif %}>Artificial Intelligence</a></li>
-              <li><a href="{{ '/glossary/' | relative_url }}" {% if page.url == '/glossary/' %}class="active"{% endif %}>Glossary</a></li>
-              <li><a href="{{ '/contribute/' | relative_url }}" {% if page.url == '/contribute/' %}class="active"{% endif %}>Contribute</a></li>
-              <li><a href="{{ '/licenses/' | relative_url }}" {% if page.url == '/licenses/' %}class="active"{% endif %}>Licences</a></li>
-              <li><a href="{{ '/contact/' | relative_url }}" {% if page.url == '/contact/' %}class="active"{% endif %}>Contact</a></li>
-              <li><a href="{{ '/help/' | relative_url }}" {% if page.url == '/help/' %}class="active"{% endif %}>Help</a></li>
-            </ul>
-          </div>
-          
-          <div class="tab-pane" id="sectionTab">
-            {% comment %}
-              Define a simple list of the collections we want to generate sidebars for.
-            {% endcomment %}
-            {%- assign collections_with_sidebars = "guide,articles,casestudies" | split: "," -%}
-
-            {%- for section_slug in collections_with_sidebars -%}
-              <div class="section-content-wrapper" data-section-content="{{ section_slug }}" style="display: none;">
-                {%- include mobile-sidebar-content.html section=section_slug -%}
-              </div>
-            {%- endfor -%}
-          </div>
-
-
-          
+      <div class="mobile-tab-content">
+        <div class="tab-pane active" id="mainTab">
+          <ul class="mobile-nav-links">
+            <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a></li>
+            <li><a href="#" data-tab-switcher="guide" data-tab-text="Clear Thinking Guide">Thinking Guide</a></li>
+            <li><a href="{{ '/case-studies/' | relative_url }}" {% if page.url contains '/case-studies/' %}class="active"{% endif %}>Case Studies</a></li>
+            <li><a href="#" data-tab-switcher="articles" data-tab-text="Collected Articles">Site Articles</a></li>
+            <li><a href="{{ '/posts/' | relative_url }}" {% if page.url contains '/posts/' or layout == 'post' %}class="active"{% endif %}>Blog Posts</a></li>
+            <li><a href="{{ '/mission-statement/' | relative_url }}" {% if page.url == '/mission-statement/' %}class="active"{% endif %}>Mission Statement</a></li>
+            <li><a href="{{ '/vision/' | relative_url }}" {% if page.url == '/vision/' %}class="active"{% endif %}>Vision</a></li>
+            <li><a href="{{ '/settings/' | relative_url }}" {% if page.url == '/settings/' %}class="active"{% endif %}>Settings</a></li>
+            <li><a href="{{ '/artificial-intelligence/' | relative_url }}" {% if page.url == '/artificial-intelligence/' %}class="active"{% endif %}>Artificial Intelligence</a></li>
+            <li><a href="{{ '/glossary/' | relative_url }}" {% if page.url == '/glossary/' %}class="active"{% endif %}>Glossary</a></li>
+            <li><a href="{{ '/contribute/' | relative_url }}" {% if page.url == '/contribute/' %}class="active"{% endif %}>Contribute</a></li>
+            <li><a href="{{ '/licenses/' | relative_url }}" {% if page.url == '/licenses/' %}class="active"{% endif %}>Licences</a></li>
+            <li><a href="{{ '/contact/' | relative_url }}" {% if page.url == '/contact/' %}class="active"{% endif %}>Contact</a></li>
+            <li><a href="{{ '/help/' | relative_url }}" {% if page.url == '/help/' %}class="active"{% endif %}>Help</a></li>
+          </ul>
         </div>
+          
+        <div class="tab-pane" id="sectionTab">
+          {% comment %}
+            Define a simple list of the collections we want to generate sidebars for.
+          {% endcomment %}
+          {%- assign collections_with_sidebars = "guide,articles,casestudies" | split: "," -%}
+
+          {%- for section_slug in collections_with_sidebars -%}
+            <div class="section-content-wrapper" data-section-content="{{ section_slug }}" style="display: none;">
+              {%- include mobile-sidebar-content.html section=section_slug -%}
+            </div>
+          {%- endfor -%}
+        </div>
+
+
+          
+      
       </div>
     </div>
+  </div>
   </div>
 </nav>
 
