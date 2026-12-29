@@ -122,15 +122,12 @@ Notice the warning sign: **vividness is not verification.** A compelling story a
 
 An [evidence]({{ "/guide/first-principles/evidence/" | relative_url }})-first audit lets us sort evolutionary claims into **four clear confidence tiers** instead of pretending everything carries equal weight:
 
-```text
-[TIER 1: Rock-Solid Biology]       Anatomy, genetics, circadian clocks, stress physiology, altricial birth, lactase persistence.
-              ↓
-[TIER 2: Strongly Tested Behaviour] Cross-cultural + comparative + developmental patterns (e.g., infant attachment distress, kin preference, coalitional in-group bias).
-              ↓
-[TIER 3: Active Hypotheses]         Plausible adaptive models still debating function vs. by-product (e.g., specific evolutionary roles of depression, humour, music, or morning sickness trade-offs).
-              ↓
-[TIER 4: Just-So Stories]           Post-hoc pop claims built on tiny WEIRD samples, cultural quirks, or zero falsifiable tests.
-```
+| Tier | Confidence Level | What Belongs Here |
+| :---: | :--- | :--- |
+| **1** | Rock-solid biology | Anatomy, genetics, circadian clocks, stress physiology, altricial birth, lactase persistence. |
+| **2** | Strongly tested behaviour | Cross-cultural, comparative, and developmental patterns (e.g., infant attachment distress, kin preference, coalitional in-group bias). |
+| **3** | Active hypotheses | Plausible adaptive models still debating function vs. by-product (e.g., specific evolutionary roles of depression, humour, music, or morning sickness trade-offs). |
+| **4** | Just-So Stories | Post-hoc pop claims built on tiny WEIRD samples, cultural quirks, or zero falsifiable tests. |
 
 Compare how differently concrete claims stack up under scrutiny:
 

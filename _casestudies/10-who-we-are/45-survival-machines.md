@@ -6,7 +6,7 @@ category: Who We Are
 subcategory: "Evolutionary Guardrails"
 opq: 0.9
 description: "Evolution is often romanticised as a wise designer aiming for health, joy, and clarity. In reality, natural selection optimises only one currency: genetic propagation. Understanding that gap—across happiness, perception, and ageing—prevents naive appeals to nature and sets an honest baseline for human flourishing."
-permalink: "/case-studies/who-we-are/fitness-not-flourishing/"
+permalink: "/case-studies/who-we-are/survival-machines/"
 tags: [Evolution, Biology, Mismatches, Biases, Evidence, Evidence-Based, Human Nature, Health, Ageing, Psychology, Cognition, Narratives]
 ---
 
