@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Abstract Value, Frictionless Money & Debt"
+title: "Abstract Value"
 subtitle: "Why Minds Built for Tangible Favours Misfire Around Prices, Mental Buckets, and Compounding Debt"
 category: Mismatches
 subcategory: "Social & Scale Mismatches"

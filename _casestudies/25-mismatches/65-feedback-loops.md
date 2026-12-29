@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Delayed, Invisible & Global Feedback Loops"
+title: "Feedback Loops"
 subtitle: "Why Stone Age Minds Struggle With Abstract Money, Distant Supply Chains, and Slow-Motion Risk"
 category: Mismatches
 subcategory: "Social & Scale Mismatches"

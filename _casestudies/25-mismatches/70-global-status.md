@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Global Status Comparison"
+title: "Global Status"
 subtitle: "Why Relative Rank, Positional Arms Races, and an 8-Billion Leaderboard Manufacture Inadequacy"
 category: Mismatches
 subcategory: "Social & Scale Mismatches"
