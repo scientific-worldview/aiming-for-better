@@ -3,6 +3,7 @@ layout: page
 title: '"Professional" Lock-In'
 subtitle: "The Unseen Hand of Self-Preservation"
 category: "Locked In"
+subcategory: "Institutional & System"
 description: "Why do institutions often prioritise self-preservation over solving root problems? Discover how bureaucratic survival halts real reform."
 permalink: "/case-studies/locked-in/institutional-control/"
 tags: [Community, Mismatches, Dysfunction, Sociology, Agendas, Control, Evidence, Identity, Inertia, Meaning, Natural, Normal]

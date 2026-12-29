@@ -3,6 +3,7 @@ layout: page
 title: "Waste"
 subtitle: "The Invention of Trash: Forgetting the Circular Logic of Nature"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: "For 3.8 billion years, nature operated without creating rubbish. Explore why the modern concept of waste is a dangerous fiction we must urgently redesign."
 permalink: "/case-studies/mismatches/waste/"
 tags: [Evidence, Mismatches, Rational, Biology, Evolution, Testability, Worldview, Agricultural Transition, Beliefs, Civilisations, Culture, Environment]

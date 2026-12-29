@@ -3,6 +3,7 @@ layout: page
 title: "Soul-Control Lock-In"
 subtitle: "Saving Your Soul by Burning Your Body"
 category: "Locked In"
+subcategory: "Coercive & Belief"
 description: "How did the Inquisition use psychological terror and eternal damnation to enforce absolute thought control? Discover the dark history of institutional dogma."
 permalink: "/case-studies/locked-in/soul-control/"
 tags: [Evidence, Power, Authority, Beliefs, Control, Sin, Doctrine, Religion, Worldview, Coercion, Community, Dogma]

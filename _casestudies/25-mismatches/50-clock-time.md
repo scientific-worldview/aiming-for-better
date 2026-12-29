@@ -3,6 +3,7 @@ layout: page
 title: "Clock Time"
 subtitle: "The Clockwork Tyranny: How We Lost the Present Moment"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: "We traded natural, cyclical rhythms for the relentless ticking of the clock. Explore why this industrial construct drives modern stress and time scarcity."
 permalink: "/case-studies/mismatches/clock-time/"
 tags: [Natural, Evidence, Mismatches, Mindfulness, Psychology, Theory, Anthropology, Clock Time, Normal, Play, Rational, Sociology]

@@ -3,6 +3,7 @@ layout: page
 title: "Brute Force Lock-In"
 subtitle: "When the Guardians Become the Jailers"
 category: "Locked In"
+subcategory: "Coercive & Belief"
 description: "What happens when elite guardians become the ultimate veto power? Learn how vested interests and brute force lock-ins can hijack an entire civilisation."
 permalink: "/case-studies/locked-in/brute-force/"
 tags: [Power, Survival, Evidence, Status, Dogma, Lock-Ins, Rational, Testability, Tradition, Brute Force, Clean Slate, Corruption]

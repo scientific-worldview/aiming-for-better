@@ -3,6 +3,7 @@ layout: page
 title: "Conflict & Violence"
 subtitle: "From the Caveman's Club to the Cruise Missile: The Industrialization of Human Conflict"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: "Small-scale ancestral conflict bore little resemblance to industrialised mass slaughter, with Leaders ordering thousands to die without risking their own skin."
 permalink: "/case-studies/mismatches/conflict-and-violence/"
 tags: [Evidence, Natural, Mismatches, Narratives, Agricultural Transition, Human History, Anthropology, Democracy, Dogma, Human Nature, Meaning, Myth]

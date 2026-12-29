@@ -3,6 +3,7 @@ layout: page
 title: 'Choice Overload'
 subtitle: "Does Having More Options Make Us Happier?"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: 'Endless consumer choice promises freedom, but results in decision paralysis, anxiety, and regret. Discover why embracing "good enough" makes us more happy.'
 permalink: "/case-studies/mismatches/choice-overload/"
 tags: [Evidence, Natural, Psychology, Mismatches, Environment, Evolution, Expression, Normal, Rational, Slogans, Survival, Testability]

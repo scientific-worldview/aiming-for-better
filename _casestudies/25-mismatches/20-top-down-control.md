@@ -3,6 +3,7 @@ layout: page
 title: "Top-Down Control"
 subtitle: "From Reputation to Regulation: The Invention of Top-Down Control"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: "Top-down rules assume people are untrustworthy by default, killing natural cooperation. Should a functioning society pivot from compliance back to autonomy?"
 permalink: "/case-studies/mismatches/top-down-control/"
 tags: [Control, Natural, Evidence, Regulation, Rules, Cooperation, Power, Autonomy, Psychology, Fear, Innate, Mismatches]

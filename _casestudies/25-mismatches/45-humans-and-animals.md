@@ -3,6 +3,7 @@ layout: page
 title: "Humans and Animals"
 subtitle: "From Kin to Commodity: The Broken Bond"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: "Industrial factory farming hides institutionalised cruelty behind cheap meat. Discover why this unnatural system endangers our health, planet, and ethics."
 permalink: "/case-studies/mismatches/humans-and-animals/"
 tags: [Natural, Evidence, Rational, Empathy, Environment, Normal, Mismatches, Innate, Narratives, Testability, Beliefs, Biology]

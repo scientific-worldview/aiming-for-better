@@ -3,6 +3,7 @@ layout: page
 title: "Mass-Media Lock-In"
 subtitle: "The Illusion of Information, The Business of Outrage"
 category: "Locked In"
+subcategory: "Institutional & System"
 description: "Modern media's addiction to outrage and polarisation keeps society divided, trapping the public in filter bubbles that halt real progress."
 permalink: "/case-studies/locked-in/mass-media/"
 tags: [Fear, Evidence, Narratives, Biases, Lock-Ins, Rational, Bad News, Democracy, Framing, Power, Survival, Testability]

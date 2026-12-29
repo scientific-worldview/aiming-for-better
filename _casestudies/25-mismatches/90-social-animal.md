@@ -3,6 +3,7 @@ layout: page
 title: "The Social Animal"
 subtitle: "A Sane Reaction to an Insane Environment"
 category: "Mismatches"
+subcategory: "Social & Scale Mismatches"
 description: "We are intensely social primates forced to live in an isolating world. Learn why treating mental distress as a broken brain ignores the real cause."
 permalink: "/case-studies/mismatches/social-animal/"
 tags: [Community, Connection, Evidence, Mental Health, Environment, Natural, Rational, Anthropology, Autonomy, Correlation, Culture, Disorder]

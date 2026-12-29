@@ -3,6 +3,7 @@ layout: page
 title: "Meaning"
 subtitle: "Why We Have Everything and Feel Nothing"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: 'Modern dissatisfaction is not a personal failure. Discover how a constant stream of effortless "easy dopamine" consumption starves our ancient reward system.'
 permalink: "/case-studies/mismatches/meaning/"
 tags: [Meaning, Evidence, Natural, Community, Survival, Connection, Contribution, Environment, Mismatches, Psychology, Rational, Slogans]

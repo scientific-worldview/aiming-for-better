@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Fitness ≠ Happiness, Truth, or Longevity"
+title: "Survival Machines"
 subtitle: "Why Natural Selection Built Survivors, Not Happy, Truth-Seeking Immortals"
 category: Who We Are
 subcategory: "Evolutionary Guardrails"
@@ -12,19 +12,21 @@ tags: [Evolution, Biology, Mismatches, Biases, Evidence, Evidence-Based, Human N
 
 ### Overview: Evolution Doesn't Care If You Feel Good
 
-Throughout *The Human Animal*—from *The Primate Blueprint* and *Mammalian Care Blueprint* through *Nature and Nurture*, *The Brain*, and *Sexuality and Reproduction*—a central theme has been understanding the deep biological wiring beneath modern life. That foundation makes it easy for readers to jump to a tempting, comforting conclusion: *"If we simply live closer to our evolved blueprint, we will naturally be healthy, happy, clear-headed, and long-lived."*
+Throughout **The Human Animal** "Who We Are" series—from [The Primate Blueprint]({{ "/case-studies/who-we-are/primate-blueprint/" | relative_url }}) and [Mammalian Care Blueprint]({{ "/case-studies/who-we-are/mammalian-care-blueprint/" | relative_url }}) through [Nature and Nurture]({{ "/case-studies/who-we-are/genetics/" | relative_url }}), [The Brain]({{ "/case-studies/who-we-are/brain/" | relative_url }}), and [Sexuality and Reproduction]({{ "/case-studies/who-we-are/sexuality-and-reproduction/" | relative_url }})—a central theme has been _understanding_{: .cool} the _deep biological wiring_{: .bold} beneath modern life. That foundation makes it easy for readers to _jump_{: .warn} to a *tempting, comforting conclusion*: "If we simply live closer to our evolved blueprint, we will naturally be healthy, happy, clear-headed, and long-lived."
 
-Stop right there.
+_Stop right there._{: .subtle}
 
-That assumption is a trap—and it is the exact objection any rigorous biologist or sceptical reader will throw at an evolutionary worldview. **Natural selection is not a benevolent engineer trying to make you peaceful, wise, or immortal.** It is a blind sorting process with exactly one objective function: _differential reproduction of genes across generations_{: .mark}.
+That *assumption* is a _trap_{: .warn}—and it is the exact objection any rigorous biologist or sceptical reader will throw at an evolutionary worldview. [Natural selection]({{ "/glossary/" | relative_url }}#natural-selection) is _not_{: .warn} a benevolent engineer trying to make you peaceful, wise, or immortal. It is a *blind sorting process* with exactly one objective function: _differential reproduction of genes across generations_{: .mark}.
 
-If anxiety keeps an ancestor alive long enough to raise two children, selection keeps anxiety. If a flattering self-delusion makes someone persuade allies more confidently, selection keeps the delusion. If a cellular mechanism boosts fertility at 20 while accelerating heart failure or cancer at 65, selection often keeps it anyway.
+If anxiety keeps an ancestor alive long enough to raise two children, *selection keeps anxiety*. If a flattering self-delusion makes someone persuade allies more confidently, *selection keeps the delusion*.
 
-![Fitness vs. Flourishing]({{ "/assets/images/casestudies/who-we-are/fitness-not-flourishing.webp" | relative_url }})
+_If a cellular mechanism boosts fertility at 20 while accelerating heart failure or cancer at 65, selection often keeps it anyway._{: .subtle}
 
-This page acts as a vital guardrail before the rest of our site examines modern health, law, politics, and daily living. It sets out the hard biological boundary between what evolution actually optimised—**inclusive genetic fitness**—and the things *we*, as conscious beings, actually care about: **reduced suffering, accurate knowledge, and healthy, lasting lives**.
+![Fitness vs. Flourishing]({{ "/assets/images/casestudies/who-we-are/fitness.webp" | relative_url }})
 
-_Living in alignment with our evolved biology is a massive upgrade over fighting it—but biology is a starting constraint, not a guarantee of paradise._{: .cool}
+This page acts as a vital guardrail before the rest of our site examines modern health, law, politics, and daily living. It sets out the hard biological boundary between what evolution actually optimised—**inclusive genetic fitness**—and the things *we*, as conscious beings, actually care about: _reduced suffering, accurate knowledge, and healthy, lasting lives._{: .mark}
+
+_Living in alignment with our evolved biology is a massive upgrade over fighting it—but biology is a starting constraint, not a guarantee of paradise._{: .subtle}
 
 ---
 
@@ -34,10 +36,16 @@ Early popular stories about evolution—especially during the nineteenth and twe
 
 Mid-twentieth-century evolutionary biology quietly dismantled that comforting picture. Several foundational frameworks showed why "adapted" rarely means "comfortable," "accurate," or "built to last":
 
-- _Inclusive fitness (W. D. Hamilton, 1964):_{: .bullet} Selection tracks how effectively genes copy themselves—both directly through offspring and indirectly through closely related kin—not the subjective wellbeing of the individual body carrying those genes.
-- _The gene-centred view (popularised by Richard Dawkins, 1976):_{: .bullet} Organisms are vehicles shaped to propagate replicators. When a vehicle's comfort or longevity conflicts with reproduction, the replicator's arithmetic wins.
-- _The "Selection Shadow" and ageing theories:_{: .bullet} Peter Medawar (1952) showed how **mutation accumulation** goes unchecked when harmful gene effects strike only *after* peak reproductive years. George C. Williams (1957) added **antagonistic pleiotropy**—the same gene can deliver an early-life advantage (higher fertility, stronger immune response, faster tissue growth) while exacting a late-life cost (degeneration, cancer risk, vascular damage). Thomas Kirkwood’s **disposable soma theory** (1977) framed the same trade-off in energy terms: in an ancestral world where predators, infections, and accidents routinely cut lives short, pouring endless metabolic energy into indefinitely repairing body cells (*the soma*) lost out to investing early in reproduction.
+- _Inclusive fitness (W. D. Hamilton, 1964):_{: .bullet} Selection tracks how effectively genes copy themselves—both directly through offspring and indirectly through closely related kin—not the subjective wellbeing of the individual body carrying those genes. (See [Inclusive Fitness]({{ "/glossary/" | relative_url }}#inclusive-fitness-kin-selection))
+
+- _The gene-centred view (popularised by Richard Dawkins, 1976):_{: .bullet} Organisms are vehicles shaped to propagate replicators. When a vehicle's comfort or longevity conflicts with reproduction, the replicator's arithmetic wins. (See [The Replicators]({{ "/articles/science/the-replicators/" | relative_url }}))
+
+- _The "Selection Shadow" and ageing theories:_{: .bullet} Peter Medawar (1952) showed how _mutation accumulation_{: .bold} goes unchecked when harmful gene effects strike only *after* peak reproductive years. George C. Williams (1957) added _antagonistic pleiotropy_{: .bold}—the same gene can deliver an *early-life advantage* (higher fertility, stronger immune response, faster tissue growth) while exacting a *late-life cost* (degeneration, cancer risk, vascular damage). Thomas Kirkwood’s _disposable soma theory_{: .bold} (1977) framed the same trade-off in energy terms:
+
+_in an ancestral world where predators, infections, and accidents routinely cut lives short, pouring endless metabolic energy into indefinitely repairing body cells (*the soma*) lost out to investing early in reproduction._{: .subtle}
+
 - _The Smoke Detector Principle (Randolph Nesse):_{: .bullet} In evolutionary medicine, negative feelings—pain, nausea, fever, fatigue, grief, and anxiety—function like smoke alarms. A false alarm (feeling anxious when no predator is there) burns a little energy; a single missed real alarm (failing to notice a real predator) ends your lineage. Natural selection therefore calibrates human alarms to be **loud, hair-trigger, and deeply unpleasant** on purpose.
+
 - _Bounded perception and cognitive trade-offs:_{: .bullet} Across cognitive psychology and behavioural ecology, researchers demonstrated that perception and judgement evolved for **survival-relevant speed under uncertainty**, not courtroom-grade objectivity. Mistaking rustling grass for a leopard wastes five seconds of running; mistaking a leopard for wind is fatal. Asymmetric error costs hardwire our default instincts toward fast pattern-matching, threat bias, and social shortcuts—long before formal science existed to correct them.
 
 #### What We Assume vs. What Selection Actually Optimises

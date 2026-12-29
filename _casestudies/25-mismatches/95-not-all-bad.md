@@ -3,6 +3,7 @@ layout: page
 title: "Good Mismatches?"
 subtitle: "Beneficial vs. Harmful Novelty, Human Plasticity, and the Ghost Baseline Trap"
 category: Mismatches
+subcategory: "Social & Scale Mismatches"
 opq: 0.9
 description: "Calling modern life 'mismatched' with our evolved biology explains huge amounts of avoidable suffering—yet novelty itself is not the villain. This guardrail separates harmful, neutral, double-edged, and life-saving mismatches, accounts for human plasticity, and exposes the Ghost Baseline trap of comparing today against a mashed-up imaginary past."
 permalink: "/case-studies/mismatches/not-all-mismatches-are-bad/"

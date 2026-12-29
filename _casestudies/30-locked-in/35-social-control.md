@@ -3,6 +3,7 @@ layout: page
 title: "Social-Control Lock-In"
 subtitle: "The Benevolent Machine That Breaks Families"
 category: "Locked In"
+subcategory: "Coercive & Belief"
 description: "Why do state child protection systems often produce worse outcomes while resisting real reform? Discover how bureaucratic self-preservation halts progress."
 permalink: "/case-studies/locked-in/social-control/"
 tags: [Evidence, Community, Nuclear Family, Alloparenting, Natural, Abuse, Normal, Power, Certainty, Culture, Lock-Ins, Mismatches]

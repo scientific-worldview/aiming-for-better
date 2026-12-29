@@ -3,6 +3,7 @@ layout: page
 title: "Therapy-Control Lock-In"
 subtitle: "The Professionalisation of Misery"
 category: "Locked In"
+subcategory: "Coercive & Belief"
 description: "By framing systemic societal failures as individual brain dysfunctions, the therapy industry locks in personal blame and halts real reform."
 permalink: "/case-studies/locked-in/therapy-control/"
 tags: [Culture, Disorder, Environment, Therapy Culture, Community, Evidence, Normal, Hypothesis, Rational, Adolescence, Conformity, Fear]

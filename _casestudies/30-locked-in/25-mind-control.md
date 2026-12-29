@@ -3,6 +3,7 @@ layout: page
 title: "Mind-Control Lock-In"
 subtitle: "The State as God, The Party as Church"
 category: "Locked In"
+subcategory: "Coercive & Belief"
 description: "When the state becomes a church and dissent is a crime, societal progress grinds to a halt. Discover how ideological dogmas freeze human advancement."
 permalink: "/case-studies/locked-in/mind-control/"
 tags: [Control, Power, Narratives, Evidence, Fear, Religion, Connection, Lock-Ins, Mismatches, Natural, Obedience, Testability]

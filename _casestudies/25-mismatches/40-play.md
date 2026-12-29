@@ -3,6 +3,7 @@ layout: page
 title: "Play"
 subtitle: "Are We Engineering Curiosity Out of Children?"
 category: "Mismatches"
+subcategory: "Everyday Mismatches"
 description: "Children are biologically wired to learn through self-directed, risky play, not safetyism. Learn why sanitising childhood is creating anxious, fragile adults."
 permalink: "/case-studies/mismatches/play/"
 tags: [Play, Evidence, Environment, Natural, Culture, Mental Health, Anthropology, Creativity, Deprivation, Emancipation, Experiment, Mentorship]

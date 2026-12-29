@@ -3,6 +3,7 @@ layout: page
 title: "Scapegoats"
 subtitle: "Why Our Brains Still Look for Witches"
 category: "Mismatches"
+subcategory: "Social & Scale Mismatches"
 description: "In times of crisis, our brains search for a scapegoat. Learn how our ancient suspicion of outsiders was weaponised into a dangerous social pathology."
 permalink: "/case-studies/mismatches/scapegoats/"
 tags: [Evidence, Survival, Fear, Minorities, Psychology, Rights, Agricultural Transition, Experiment, Narratives, Rational, Biases, Civilisations]

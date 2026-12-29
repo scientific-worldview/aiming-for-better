@@ -3,6 +3,7 @@ layout: page
 title: "Crime-Control Lock-In"
 subtitle: "When Keeping Us Safe Becomes Big Business"
 category: "Locked In"
+subcategory: "Institutional & System"
 description: "When the punishment industry profits from crime, evidence-based reform grinds to a halt. Discover how political slogans block safer, smarter solutions."
 permalink: "/case-studies/locked-in/crime-control/"
 tags: [Evidence, Community, Power, Evidence-Based, Fear, Laws, Survival, Narratives, Psychology, Rational, Education, Enforcement]

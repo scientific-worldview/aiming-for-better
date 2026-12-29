@@ -3,6 +3,7 @@ layout: page
 title: "Class-Control Lock-In"
 subtitle: "The Great Chain of Being"
 category: "Locked In"
+subcategory: "Coercive & Belief"
 description: "For a thousand years, the Great Chain of Being justified an unchangeable hierarchy. Discover how the feudal system bound European society to servitude."
 permalink: "/case-studies/locked-in/class-control/"
 tags: [Power, Natural, Evidence, Inequality, Egalitarian, Reciprocity, Rules, Status, Autonomy, Control, Hierarchies, Human History]
