@@ -3,7 +3,6 @@ layout: page
 title: "Thinking Guide"
 subtitle: "A Clean Slate Approach to Overriding the Herd"
 permalink: "/guide/"
-bg_image: /assets/images/bg-images/bg-266.webp
 opq: 0.9
 description: "Are your beliefs your own, or inherited from the herd? Explore how to escape groupthink by applying testability, evidence, and the scientific method."
 tags: [Groupthink, Beliefs, Assumptions, Worldview, The Herd, Critical Thinking]

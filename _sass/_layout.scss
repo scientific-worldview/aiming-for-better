@@ -81,6 +81,35 @@
   }
 }
 
+.home-visual {
+  width: 100%;
+  margin: 0 auto clamp(0.75rem, 2vw, 1.5rem);
+  padding: 0;
+}
+
+.home-hero-image {
+  display: block;
+  width: 100%;        // full width on phones & portrait tablets
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain; // never crops or distorts
+}
+
+// Desktop, laptops, and landscape tablets: cap height so the whole image fits on screen
+@media (min-width: 769px) and (orientation: landscape) {
+  .home-visual {
+    padding: 0 1rem;
+  }
+
+  .home-hero-image {
+    width: auto;           // lets the box hug the image tightly (good for border-radius/shadows)
+    max-width: min(100%, 1100px);
+    max-height: 55vh;      // fallback for older browsers
+    max-height: 55svh;     // keeps the full image visible beneath the navbar + hero
+  }
+}
+
 .sidebar {
   background: rgba(255, 255, 255, var(--content-bg-alpha, 0.5));
   border-radius: 20px;

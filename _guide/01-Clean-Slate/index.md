@@ -3,7 +3,6 @@ layout: page
 title: "The Clean Slate"
 subtitle: 'The Clean Slate Challenge - Starting From "I don`t Know"'
 category: "Clean Slate"
-bg_image: /assets/images/bg-images/bg-263.webp
 opq: 0.90
 description: "Would you abandon your cherished beliefs if your life depended on it? Explore the Clean Slate Challenge and learn to build a worldview based on real evidence."
 tags: [Clean Slate, Beliefs, Evidence, Biases, Assumptions, Intellectual Humility]

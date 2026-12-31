@@ -12,53 +12,61 @@ tags: [Evolution, Fallacies, Ethics, Morality, Philosophy, Biases, Evidence, Evi
 
 ### Overview: A Fact Is Not a Command
 
-In [Fitness ≠ Happiness, Truth, or Longevity]({{ "/case-studies/who-we-are/fitness-not-flourishing/" | relative_url }}), we dismantled the first comforting myth about evolution: natural selection optimises gene propagation, *not* joy, accuracy, or long healthy lives.
+In [Survival Machines]({{ "/case-studies/who-we-are/fitness-not-flourishing/" | relative_url }}) (where Fitness ≠ Happiness, Truth, or Longevity), we dismantled the first **comforting myth** about evolution: natural selection optimises gene propagation, _not_{: .warn} joy, accuracy, or long healthy lives.
 
-That immediately exposes a second, far sneakier trap hiding across politics, medicine, ethics, and everyday debate: **jumping from how nature *is* to how human life *ought* to be**.
+That immediately exposes a second, far sneakier _trap_{: .warn} *hiding across* politics, medicine, ethics, and everyday debate: _jumping_{: .warn} from _how nature **IS** to how human life **OUGHT** to be._{: .mark}
 
 You hear it everywhere:
 
 - *"That’s just human nature—so there’s no point fighting it."*
+
 - *"It’s 100% natural, so it must be better and safer for your body."*
-- *"That behaviour is unnatural, so it must be morally wrong."*
+
+- *"That behaviour is unnatural / abnormal, so it must be morally wrong."*
+
 - *"Survival of the fittest is nature’s law—protecting the weak interferes with progress."*
 
 ![The Appeal to Nature Trap]({{ "/assets/images/casestudies/who-we-are/appeal-to-nature.webp" | relative_url }})
 
-Notice something awkward about those statements: **they are logically broken, yet wildly persuasive**. Humans treat *"natural"* as a halo word and *"unnatural"* as a warning label—right up until someone points out that arsenic, rabies, tetanus, earthquakes, and death-cap mushrooms are completely natural, while eyeglasses, clean piped water, antibiotics, dentistry, and insulin therapy are completely artificial.
+Notice something *awkward* about those statements: _they are_{: .mark} [logically broken]({{ "/guide/thinking-for-yourself/logical-fallacies/" | relative_url }}), _yet wildly persuasive_{: .mark}. Humans treat *"natural"* as a halo word and *"unnatural"* as a warning label—right up until someone points out that arsenic, rabies, tetanus, earthquakes, and death-cap mushrooms are completely natural, while eyeglasses, clean piped water, antibiotics, dentistry, and insulin therapy are completely artificial.
 
 Even more importantly, this page answers the sharpest critique anyone could aim at *this very website*. Earlier, we argued in [Natural vs. Normal]({{ "/guide/human-history/natural-vs-normal/" | relative_url }}) that modern society clashes painfully with our evolved baseline. Does that mean we are making an appeal to nature ourselves?
 
-**No—and the distinction is crucial.** We never argue for tight cooperative communities, restorative sleep, or childhood warmth *because* Paleolithic ancestors lived that way. We argue for them because **empirical evidence shows humans measurably suffer when stripped of them, and measurably flourish when those conditions are met**. Biology supplies the terrain and the constraints; it never writes our ethical instructions for us.
+**No—and the distinction is crucial.** We never argue for tight cooperative communities, restorative sleep, or childhood warmth *because* Paleolithic ancestors lived that way. _We argue for them because empirical evidence shows humans measurably suffer when stripped of them, and measurably flourish when those conditions are met_{: .mark}. Biology supplies the terrain and the constraints; *it never writes our ethical instructions for us*.
 
-_Descriptive science tells us how reality works—it cannot, by itself, command us what to value._{: .mark}
+_Descriptive science tells us how reality works—it cannot, by itself, command us what to value._{: .subtle}
 
 ---
 
 ### Historical Perspective / Background Information
 
-Philosophers caught humans smuggling moral rules out of raw facts centuries ago—yet society keeps inventing fresh packaging for the exact same blunder.
+Philosophers caught humans smuggling moral rules out of raw facts centuries ago—_yet society keeps inventing fresh packaging for the exact same_{: .mark} _blunder_{: .warn}.
 
 #### Three Distinct Ideas People Often Lump Together
 
-Popular debate routinely uses *"naturalistic fallacy"* as a catch-all slap. Keeping the three related concepts separate keeps our thinking sharp:
+Popular debate routinely uses ["naturalistic narrative"]({{ "/case-studies/narratives/naturalistic-narrative/" | relative_url }}) as a catch-all slap. Keeping the three related concepts separate keeps our thinking sharp:
 
-- _The Is–Ought Problem ("Hume’s Guillotine", 1739):_{: .bullet} In *A Treatise of Human Nature*, Scottish philosopher David Hume noticed a recurring sleight of hand in moral writing. Authors spend pages carefully describing what *is* (or *is not*) the case—then suddenly switch to announcing what *ought* (or *ought not*) to happen, without explaining how a value judgement popped out of a plain description. You cannot derive a prescription strictly from facts alone unless you also state a **value premise** connecting them.
+- _The Is–Ought Problem ("Hume’s Guillotine", 1739):_{: .bullet} In *A Treatise of Human Nature*, Scottish philosopher David Hume noticed a recurring sleight of hand in moral writing. Authors spend pages carefully describing what *is* (or *is not*) the case—then suddenly switch to announcing what *ought* (or *ought not*) to happen, _without explaining how a_{: .mark} [value judgement]({{ "/glossary/" | relative_url }}#value-based-claim) _popped out of a plain description_{: .mark}. You cannot derive a prescription strictly from facts alone unless you also state a _value premise_{: .bold} connecting them.
+
 - _The Naturalistic Fallacy (G. E. Moore, 1903):_{: .bullet} In *Principia Ethica*, G. E. Moore coined this specific term for a narrower technical error: trying to define *"good"* strictly as identical to some single natural property (such as *"pleasure,"* *"evolutionary progress,"* or *"what increases survival"*). Moore’s "open question argument" noted that even if something maximises evolutionary fitness or pleasure, it still makes coherent sense to ask, *"Yes, I know it does that—but is it actually good?"*
+
 - _The Appeal to Nature:_{: .bullet} The everyday rhetorical fallacy sitting right alongside both: assuming *"X is natural, therefore X is good, safe, or morally right"*—and its flip side, *"X is artificial or rare in nature, therefore X is bad, harmful, or wrong."*
 
 #### When the Fallacy Escaped Philosophy and Shaped History
 
-Misusing biology as a moral rulebook is not merely a harmless pub-argument error. Over the last two centuries, it powered real institutions and immense harm:
+Mis-using biology as a moral rulebook is not merely a harmless pub-argument error. Over the last two centuries, it powered real institutions and immense _harm_{: .warn}:
 
-- _Social Darwinism (late 19th century):_{: .bullet} Following Darwin’s *On the Origin of Species* (1859), philosopher Herbert Spencer coined *"survival of the fittest"* in *Principles of Biology* (1864)—a phrase Darwin later adopted in 1869. Spencer and subsequent Social Darwinists turned a description of ecological competition into a brutal prescription for human society, portraying poverty, ruthless monopolies, colonial subjugation, and the abandonment of sick or disabled citizens as nature’s rightful "weeding" process.
-- _The Eugenics Movement (late 19th–mid 20th centuries):_{: .bullet} Framing selective reproduction as merely "assisting natural selection" gave scientific-sounding cover to forced sterilisations, racial hierarchies, discriminatory immigration laws, and—at its catastrophic extreme—industrialised mass murder.
-- _Natural Law Traditions & Rigid Roles:_{: .bullet} Across centuries of religious and conservative thought, appeals to a fixed *"natural order"* or *"design purpose"* have been used to declare hierarchy, patriarchy, contraception bans, or non-procreative sexual relationships intrinsically wrong—treating biological tendencies or reproductive mechanics as binding moral statutes.
-- _Modern Wellness & Romantic Primitivism:_{: .bullet} Contemporary marketing flips the political polarity while keeping the exact same flawed logic—selling untested "all-natural" supplements, demonising "synthetic chemicals," resisting vaccines or modern medicine, or romanticising ancestral life as peaceful Eden.
+- _Social Darwinism (late 19th century):_{: .bullet} Following Darwin’s *On the Origin of Species* (1859), philosopher Herbert Spencer coined *"survival of the fittest"* in *Principles of Biology* (1864)—a phrase Darwin later adopted in 1869. Spencer and subsequent Social Darwinists turned a description of ecological competition into a brutal prescription for human society, portraying poverty, ruthless monopolies, [colonial subjugation]({{ "/case-studies/pseudoscience/colonial-administrations/" | relative_url }}), and the _abandonment_{: .warn} of sick or disabled citizens as nature’s rightful "weeding" process.
+
+- _The Eugenics Movement (late 19th–mid 20th centuries):_{: .bullet} Framing [selective reproduction]({{ "/case-studies/pseudoscience/eugenics/" | relative_url }}) as merely "assisting natural selection" gave [scientific-sounding]({{ "/guide/First-Principles/testability" | relative_url }}#pseudoscience-sciency-sounding-ideas) cover to forced sterilisations, racial hierarchies, discriminatory immigration laws, and—at its _catastrophic_{: .warn} extreme—**industrialised mass murder**.
+
+- _Natural Law Traditions & Rigid Roles:_{: .bullet} Across centuries of religious and conservative thought, appeals to a fixed *"natural order"* or *"design purpose"* have been used to declare hierarchy, patriarchy, contraception bans, or non-procreative sexual relationships intrinsically wrong—treating biological tendencies or reproductive mechanics as binding moral statutes, forgetting [co-regulation]({{ "/glossary/" | relative_url }}#co-regulation) and [inclusive fitness]({{ "/glossary/" | relative_url }}#inclusive-fitness).
+
+- _Modern Wellness & Romantic Primitivism:_{: .bullet} Contemporary marketing flips the political polarity while keeping the exact same flawed logic—selling untested "all-natural" supplements, demonising "synthetic chemicals," resisting vaccines or modern medicine, or romanticising ancestral life as a peaceful Eden.
 
 #### The Mirror-Image Twin: The Moralistic Fallacy
 
-Just as dangerous—and wildly popular among well-intentioned progressives—is running Hume’s gap in reverse: **jumping from what *ought* to be to declaring what *is***.
+Just as dangerous—and wildly popular among well-intentioned progressives—is running Hume’s gap in reverse: jumping from what *ought* to be to declaring what *is***.
 
 | Fallacy | Direction of the Leap | Classic Formula | Real-World Example |
 | :--- | :--- | :--- | :--- |
@@ -66,7 +74,7 @@ Just as dangerous—and wildly popular among well-intentioned progressives—is 
 | **Naturalistic Fallacy** *(Moore’s narrower form)* | Definition collapse | *"Good literally just means 'natural' (or 'more fitness')."* | Treating evolutionary success itself as the sole definition of ethical progress. |
 | **Moralistic Fallacy** *(Ought → Is)* | Moral wish → Denial of fact | *"It would be unfair or ugly if true, therefore biology can’t work that way."* | Assuming zero innate average differences in temperament, risk, or behaviour—or insisting criminal behaviour springs purely from free choice untouched by neurobiology. |
 
-Both mistakes fuse **truth** and **morality** together. Both sabotage honest inquiry.
+Both mistakes fuse **truth** and **morality** together. *Both sabotage honest inquiry*.
 
 ---
 
@@ -76,7 +84,7 @@ Before deciding how evolutionary evidence should inform law, health, or daily li
 
 #### The Problem
 
-How do we draw serious, practical guidance from evolutionary biology—recognising genuine mismatches across housing, sleep, diet, childhood care, and law—without accidentally smuggling blind natural processes into our ethics, *or* denying inconvenient biological facts because they clash with our political wishes?
+How do we draw serious, practical guidance from evolutionary biology—recognising _genuine_{: .cool} [mismatches]({{ "/case-studies/mismatches" | relative_url }}) across housing, sleep, diet, childhood care, and law—without accidentally smuggling blind natural processes into our ethics, *or* denying inconvenient biological facts because they clash with our political wishes?
 
 #### The Stated Need
 
@@ -100,9 +108,9 @@ How do we draw serious, practical guidance from evolutionary biology—recognisi
 
 Claims anchored purely in *"natural"* versus *"unnatural"* dodge real-world checking—until we translate them into [testable]({{ "/guide/first-principles/testability/" | relative_url }}) outcomes:
 
-- _Safety and efficacy tests:_{: .bullet} Does a "natural" remedy beat a placebo in blinded human trials, or outperform a synthesised drug? Does vaccination carry a far lower overall risk of hospitalisation, long-term harm, or death than acquiring "natural immunity" by catching the live virus? Clinical trials and population data answer those questions directly. Where a substance originated—in a plant or in a factory—tells you nothing on its own about whether it is safe or effective; only its **chemical structure, dose, purity, and tested effect inside the body** do.
+- _Safety and efficacy tests:_{: .bullet} Does a "natural" remedy beat a placebo in blinded human trials, or outperform a synthesised drug? Does vaccination carry a far lower overall risk of hospitalisation, long-term harm, or death than acquiring "natural immunity" by catching the live virus? Clinical trials and population data answer those questions directly. Where a substance originated—in a plant or in a factory—tells you nothing on its own about whether it is safe or effective; only its chemical structure, dose, purity, and tested effect inside the body do.
 
-- _Exposure of hidden premises:_{: .bullet} Whenever an argument claims *"we ought to do X because X occurs in nature,"* run a simple **consistency test**. Ask: *Do you also endorse infanticide, parasite load, raiding neighbours, or dying of an infected tooth?* The instant the speaker adds *"well, obviously not those bits!"* they have proved that *naturalness* isn't actually their criterion—they are secretly using **human wellbeing** to pick and choose.
+- _Exposure of hidden premises:_{: .bullet} Whenever an argument claims *"we ought to do X because X occurs in nature,"* run a simple **consistency test**. Ask: *Do you also endorse infanticide, parasite load, raiding neighbours, or dying of an infected tooth?* The instant the speaker adds *"well, obviously not those bits!"* they have proved that *naturalness* isn't actually their criterion—they are secretly using _human wellbeing_{: .cool} to pick and choose.
 
 - _Separating biology from endorsement:_{: .bullet} Check whether an empirical finding (for instance, average group variation, adolescent impulse risk, or evolutionary threat bias) holds under replication *independently* of whether society finds the finding flattering or uncomfortable.
 
