@@ -77,7 +77,7 @@ When the justice system only looks for _bad actors_{: .bold}, several problems a
 
 - _Underfunding Prevention:_{: .bullet} Programmes that could stop harm before it happens often *get* _little support_{: .warn}.
 
-- _Stigmatisation:_{: .bullet} Labeling people as "criminals"/"offenders" makes it harder for them to reintegrate, which often *pushes them back* into crime, known as [deviance amplification]({{ "/glossary/" | relative_url }}#deviance-amplification).
+- _Stigmatisation:_{: .bullet} labelling people as "criminals"/"offenders" makes it harder for them to reintegrate, which often *pushes them back* into crime, known as [deviance amplification]({{ "/glossary/" | relative_url }}#deviance-amplification).
 
 > The result is a cycle: *society punishes* [symptoms]({{ "/case-studies/society/normal-living/treating-symptoms/" | relative_url }}) *while the causes persist,* making crime _harder to reduce_{: .warn} and communities *less safe*.
 

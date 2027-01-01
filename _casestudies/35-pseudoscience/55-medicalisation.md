@@ -68,7 +68,7 @@ The state and the medical industry are [treating the symptoms]({{ "/case-studies
 #### The Stated Need
 
 - To separate _genuine_{: .cool}, _measurable_{: .bold} biological diseases (like Alzheimer's or schizophrenia) from the **pseudoscientific medicalisation** of [evolutionary mismatches]({{ "/case-studies/mismatches/" | relative_url }}).
-- To demand physical [evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) before labeling a natural human behaviour as a "disorder."
+- To demand physical [evidence]({{ "/guide/first-principles/evidence/" | relative_url }}) before labelling a natural human behaviour as a "disorder."
 - To _stop_{: .warn} using **"clinical language"** to enforce [obedience]({{ "/glossary/" | relative_url }}#obedience) to *unnatural societal structures* and **socially constructed** [norms]({{ "/case-studies/society/sociology/norms/" | relative_url }}).
 
 #### The Prevailing Narratives
@@ -91,7 +91,7 @@ If you have diabetes, a doctor can test your blood sugar. If you have cancer, a 
 
 In contrast, the vast majority of conditions in the DSM (Diagnostic and Statistical Manual) and the ICD (International Classification of Diseases) possess _zero_{: .warn} biological markers. There is no blood test for "Oppositional Defiant Disorder". There is no brain scan for "Major Depressive Disorder". 
 
-The DSM is, in many respects, _pseudoscientific bullshit_{: .warn}. It is a _catalogue_{: .bold} of *socially inconvenient behaviours* voted on by committees of psychiatrists. It medicalises grief by putting a time limit on mourning before it becomes a "disorder". It medicalises childhood by [labeling]({{ "/glossary/" | relative_url }}#labeling) a young boy's *biological need* to move and play as "ADHD," _demanding he be drugged so he can sit quietly in an artificial classroom_{: .mark}.
+The DSM is, in many respects, _pseudoscientific bullshit_{: .warn}. It is a _catalogue_{: .bold} of *socially inconvenient behaviours* voted on by committees of psychiatrists. It medicalises grief by putting a time limit on mourning before it becomes a "disorder". It medicalises childhood by [labelling]({{ "/glossary/" | relative_url }}#labelling) a young boy's *biological need* to move and play as "ADHD," _demanding he be drugged so he can sit quietly in an artificial classroom_{: .mark}.
 
 #### Objective vs. Intersubjective
 

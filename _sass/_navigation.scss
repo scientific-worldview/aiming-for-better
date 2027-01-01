@@ -129,26 +129,44 @@
   }
 }
 
-/*Dropdown Menu Styles*/
+
+/* Dropdown Menu Styles */
 .dropdown-content {
-  display: none;
   position: absolute;
-  top: 100%; /* Places it directly below the parent */
-  right: 0;   /* Aligns to the left edge of the parent */
-  margin-top: 8px;
-  padding: 8px;
-  
+  top: 100%;
+  right: 0;               // keeps menu anchored right so it doesn't spill off-screen
+  margin: 8px 0 0;        // keeps the visual 8px gap...
+  padding: 6px;
+  min-width: 190px;
+  list-style: none;
+
   background-color: white;
   border-radius: 10px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
   z-index: 1000;
 
+  opacity: 0;
+  visibility: hidden;
+  // 0.2s grace period before fading out; menu stays clickable until fade ends
+  transition: opacity 0.18s ease 0.2s, visibility 0s linear 0.38s;
+
+  // Invisible bridge filling the 8px gap (plus a small side cushion for diagonal moves)
+  &::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: -12px;
+    right: -12px;
+    height: 16px;
+    background: transparent;
+  }
+
   li {
+    display: block;
     margin: 0;
-    padding: 8px 12px;
-    color: var(--dark);
-    font-weight: 500;
-    transition: background-color 0.3s ease;
+    padding: 0;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
 
     &:hover {
       background-color: rgba(0, 0, 0, 0.05);
@@ -156,24 +174,19 @@
     }
 
     a {
+      display: block;      // makes the full row clickable, not just the letters
+      padding: 8px 12px;
       text-decoration: none;
-      color: inherit; /* Inherit color from li */
+      color: inherit;
     }
   }
-
 }
 
 .dropdown:hover .dropdown-content,
-.dropdown-content:hover {
-  display: block;
-}
-
-.dropdown-content li {
-  display: block;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
+.dropdown:focus-within .dropdown-content {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.12s ease 0s, visibility 0s linear 0s; // opens immediately
 }
 
 .dropbtn {

@@ -48,7 +48,7 @@ Yes, many of these individuals have committed terrible crimes, and society requi
 
 Many of these institutional enforcers regard themselves as "good people". In casual interaction, they seem perfectly nice. But we must evaluate actions objectively. If a person is prepared to lock another human being in a cage based on psychological models and narratives that lack definitive, scientific proof, how else can we categorize that [behaviour]({{ "/guide/human-history/psychology/" | relative_url }})?
 
-They are quick to apply [labeling]({{ "/glossary/" | relative_url }}#labeling) to others:
+They are quick to apply [labelling]({{ "/glossary/" | relative_url }}#labelling) to others:
 
 - _Offender_{: .bullet}
 
@@ -60,7 +60,7 @@ They are quick to apply [labeling]({{ "/glossary/" | relative_url }}#labeling) t
 
 - Or whatever _label_{: .warn} is chosen by the secular priesthood, the mass (especially tabloid) media, and even unthinking Joe Public.
 
-Sociologists have long recognized that this [labeling]({{ "/glossary/" | relative_url }}#labeling) can lead to "[deviance amplification]({{ "/glossary/" | relative_url }}#deviance-amplification)", where marginalised (often traumatised from childhood) individuals internalise the stigma. If they can label us, those of us who stand on the bedrock of [critical thinking]({{ "/guide/thinking-for-yourself/" | relative_url }}) and the [scientific method]({{ "/guide/first-principles/scientific-method/" | relative_url }}) have *every right to label them*.
+Sociologists have long recognized that this [labelling]({{ "/glossary/" | relative_url }}#labelling) can lead to "[deviance amplification]({{ "/glossary/" | relative_url }}#deviance-amplification)", where marginalised (often traumatised from childhood) individuals internalise the stigma. If they can label us, those of us who stand on the bedrock of [critical thinking]({{ "/guide/thinking-for-yourself/" | relative_url }}) and the [scientific method]({{ "/guide/first-principles/scientific-method/" | relative_url }}) have *every right to label them*.
 
 ---
 

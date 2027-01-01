@@ -80,11 +80,11 @@ Both mistakes fuse **truth** and **morality** together. *Both sabotage honest in
 
 ### Step 1: Wipe the Slate Clean
 
-Before deciding how evolutionary evidence should inform law, health, or daily living, we have to sever two lazy shortcuts: *"natural equals good"* and *"unpleasant equals untrue."*
+Before deciding *how* evolutionary evidence should inform law, health, or daily living, we have to sever two _lazy_{: .warn} **shortcuts**: *"natural equals good"* and *"unpleasant equals untrue."*
 
 #### The Problem
 
-How do we draw serious, practical guidance from evolutionary biology—recognising _genuine_{: .cool} [mismatches]({{ "/case-studies/mismatches" | relative_url }}) across housing, sleep, diet, childhood care, and law—without accidentally smuggling blind natural processes into our ethics, *or* denying inconvenient biological facts because they clash with our political wishes?
+How do we draw serious, practical guidance from evolutionary biology—recognising _genuine_{: .cool} [mismatches]({{ "/case-studies/mismatches" | relative_url }}) across housing, sleep, diet, childhood care, and law—without accidentally smuggling blind natural processes into our ethics, *or* _denying inconvenient biological facts because they clash with our political wishes?_{: .mark}
 
 #### The Stated Need
 
@@ -97,8 +97,8 @@ How do we draw serious, practical guidance from evolutionary biology—recognisi
 
 - _"'Natural' is a reliable shortcut for safe, healthy, and wholesome":_{: .bullet} Ignores chemistry and biology entirely. Toxicity depends on molecular structure and dose—not whether a compound grew in a plant or inside a stainless-steel reactor.
 - _"Evolutionary science automatically justifies cruelty, selfishness, or inequality":_{: .bullet} A widespread misconception (and strawman) claiming that studying violence, status competition, or biological variance means *endorsing* them. By that logic, studying cancer means being pro-tumour.
-- _"If we accept a biological constraint exists, society is powerless to respond":_{: .bullet} Confuses **understanding a tendency** with **surrendering to it**. Knowing gravity pulls down didn't force humans to stay grounded—it let engineers build wings.
-- _"Moral equality requires pretending every human brain and body works identically":_{: .bullet} A classic moralistic trap. Equal dignity and fair treatment are **ethical commitments**, not claims that biological variance doesn't exist.
+- _"If we accept a biological constraint exists, society is powerless to respond":_{: .bullet} Confuses _understanding a tendency_{: .bold} with *surrendering to it*. Knowing gravity pulls down didn't force humans to stay grounded—it let engineers build wings.
+- _"Moral equality requires pretending every human brain and body works identically":_{: .bullet} A classic moralistic trap. Equal dignity and fair treatment are _ethical commitments_{: .bold}, not claims that biological variance doesn't exist.
 
 ---
 
@@ -108,9 +108,9 @@ How do we draw serious, practical guidance from evolutionary biology—recognisi
 
 Claims anchored purely in *"natural"* versus *"unnatural"* dodge real-world checking—until we translate them into [testable]({{ "/guide/first-principles/testability/" | relative_url }}) outcomes:
 
-- _Safety and efficacy tests:_{: .bullet} Does a "natural" remedy beat a placebo in blinded human trials, or outperform a synthesised drug? Does vaccination carry a far lower overall risk of hospitalisation, long-term harm, or death than acquiring "natural immunity" by catching the live virus? Clinical trials and population data answer those questions directly. Where a substance originated—in a plant or in a factory—tells you nothing on its own about whether it is safe or effective; only its chemical structure, dose, purity, and tested effect inside the body do.
+- _Safety and efficacy tests:_{: .bullet} Does a "natural" remedy beat a placebo in blinded human trials, or outperform a synthesised drug? Does vaccination carry a far lower overall risk of hospitalisation, long-term harm, or death than acquiring "natural immunity" by catching the live virus? Clinical trials and population data answer those questions directly. Where a substance originated—in a plant or in a factory—tells you nothing on its own about whether it is safe or effective; _only its chemical structure, dose, purity, and tested effect inside the body do._{: .mark}
 
-- _Exposure of hidden premises:_{: .bullet} Whenever an argument claims *"we ought to do X because X occurs in nature,"* run a simple **consistency test**. Ask: *Do you also endorse infanticide, parasite load, raiding neighbours, or dying of an infected tooth?* The instant the speaker adds *"well, obviously not those bits!"* they have proved that *naturalness* isn't actually their criterion—they are secretly using _human wellbeing_{: .cool} to pick and choose.
+- _Exposure of hidden premises:_{: .bullet} Whenever an argument claims *"we ought to do X because X occurs in nature,"* run a simple _consistency test_{: .bold}. Ask: "Do you also endorse infanticide, parasite load, raiding neighbours, or dying of an infected tooth?" The instant the speaker adds *"well, obviously not those bits!"* they have proved that *naturalness* isn't actually their criterion—they are secretly using _human wellbeing_{: .cool} to pick and choose.
 
 - _Separating biology from endorsement:_{: .bullet} Check whether an empirical finding (for instance, average group variation, adolescent impulse risk, or evolutionary threat bias) holds under replication *independently* of whether society finds the finding flattering or uncomfortable.
 
@@ -120,7 +120,7 @@ Claims anchored purely in *"natural"* versus *"unnatural"* dodge real-world chec
 
 - _Intersubjective:_{: .bullet} Words like *"natural,"* *"unnatural,"* *"pure,"* *"wholesome,"* *"intended,"* *"perverted,"* and *"dignified"*—plus moral commitments such as choosing to minimise avoidable suffering, treat people equally under the law, or protect future generations.
 
-Notice where the confusion hides. Because *"natural"* sounds scientific—evoking biology textbooks and untouched forests—people disguise **subjective aesthetic or religious preferences** inside a cloak of objective authority.
+Notice where the confusion hides. Because *"natural"* sounds scientific—evoking biology textbooks and untouched forests—_people disguise subjective aesthetic or religious preferences inside a cloak of objective authority_{: .mark}.
 
 #### Only EVIDENCE Matters
 
@@ -134,7 +134,7 @@ An [evidence]({{ "/guide/first-principles/evidence/" | relative_url }})-first au
   - Primate and human ecology spans wildly contradictory behaviours—deep cooperative sharing *and* coalitional raiding; lifelong pair bonds *and* infidelity; tender alloparenting *and* harsh neglect under famine. Anyone pointing vaguely at *"nature"* is holding up a mirror and cherry-picking whichever reflection flatters their politics or marketing.
 
 - **How a scientific worldview legitimately bridges *Is* to *Ought*:**
-  - Hume is right that you cannot jump from `Fact` directly to `Command`. You bridge the gap transparently with an **explicitly stated value premise** (an *if–then* engineering rule):
+  - Hume is right that you cannot jump from `Fact` directly to `Command`. You bridge the gap transparently with an *explicitly stated* _value premise_{: .bold} (an *if–then* engineering rule):
 
 | Logic | Role | Statement |
 | :---: | :--- | :--- |
@@ -142,7 +142,7 @@ An [evidence]({{ "/guide/first-principles/evidence/" | relative_url }})-first au
 | **AND** | Empirical fact | Evidence shows chronic isolation, sleep deprivation, or untreated infection cause measurable harm. |
 | **THEN** | Actionable conclusion | We ought to redesign housing, schedules, and healthcare accordingly. |
 
-That move commits zero fallacy. Anyone is free to disagree with the opening premise (*"I don't care about reducing suffering"*)—which brings real value disputes honestly into the daylight rather than hiding them behind fake claims about *"nature's plan."* Once the goal is agreed, however, **evidence dictates the route**.
+That move commits zero fallacy. Anyone is free to disagree with the opening premise (*"I don't care about reducing suffering"*)—which brings real value disputes honestly into the [daylight]({{ "/" | relative_url }}) rather than hiding them behind fake claims about *"nature's plan."* Once the goal is agreed, however, **evidence dictates the route**.
 
 ---
 
@@ -152,19 +152,19 @@ Letting the appeal to nature—or its moralistic twin—steer real policy produc
 
 #### 1. Medical Harm and Consumer Manipulation
 
-Marketing industries weaponise chemophobia (*"chemical-free!"*, despite water itself being a chemical) and *"all-natural"* branding to sell ineffective or unregulated potions while breeding needless suspicion toward thoroughly tested vaccines, water fluoridation, and evidence-based pharmacology. Meanwhile, real environmental hazards (like microplastics or endocrine-disrupting industrial compounds) get lumped vaguely alongside harmless synthetic additives—blurring actual toxicity data with slogan warfare.
+Marketing industries _weaponise_{: .warn} _chemophobia_{: .bold} (*"chemical-free!"*, despite water itself being a chemical!) and *"all-natural"* branding to sell ineffective or unregulated potions while **breeding needless suspicion** toward _thoroughly tested_{: .cool} vaccines, water fluoridation, and evidence-based pharmacology. Meanwhile, real environmental hazards (like microplastics or endocrine-disrupting industrial compounds) get lumped vaguely alongside harmless synthetic additives—blurring actual toxicity data with slogan warfare.
 
 #### 2. Justifying Avoidable Injustice as "Inevitable"
 
-Whenever society mistakes a biological *tendency* (such as tribal suspicion, male status aggression, or hierarchy formation) for a moral *verdict*, it stops building institutions that channel or buffer those tendencies. Social Darwinism used that exact dodge to write off poverty, child labour, and inequality as unavoidable natural law—ignoring that cooperative rules, public health, and legal equality exist precisely to prevent brutal outcomes.
+Whenever society *mistakes* a biological *tendency* (such as tribal suspicion, male status aggression, or hierarchy formation) for a moral *verdict*, it stops building institutions that channel or buffer those tendencies. Social Darwinism used that exact _dodge_{: .warn} to write off poverty, child labour, and inequality as "unavoidable natural law"—ignoring that cooperative rules, public health, and legal equality exist precisely to prevent brutal outcomes.
 
 #### 3. Weaponising "Unnatural" Against Harmless Diversity
 
-Labelling minority traits, contraception, medical interventions, or unconventional cooperative living arrangements *"against nature"* turns personal disgust or [tradition]({{ "/glossary/" | relative_url }}#tradition) into moral condemnation—without ever having to prove **actual measurable harm**. *(Notice the exact symmetry with censoring fiction or unfamiliar art on disgust alone rather than objective harm.)*
+[Labelling]({{ "/glossary/" | relative_url }}#labelling) minority traits, contraception, medical interventions, or unconventional cooperative living arrangements *"against nature"* turns personal disgust or [tradition]({{ "/glossary/" | relative_url }}#tradition) into moral condemnation—_without ever having to prove actual measurable harm_{: .mark}.
 
 #### 4. Blinding Policy Through the Moralistic Fallacy
 
-When activists, academics, or lawmakers treat certain empirical questions as morally forbidden (*"if we acknowledge biological constraints, bad people might misuse it!"*), science stalls and policy gets designed for imaginary blank-slate humans. In criminal justice—as explored in [Diminished Responsibility?]({{ "/case-studies/law/theory/diminished-responsibility/" | relative_url }})—clinging to the *ought* of absolute free-will blameworthiness blinds the legal system to hard *is* facts about brain development, trauma, and neurobiology. Honesty never requires cruelty; denying reality never produces lasting fairness.
+When activists, academics, or lawmakers treat certain empirical questions as "morally forbidden" (*"if we acknowledge biological constraints, bad people might misuse it!"*), science stalls and policy gets designed for _imaginary_{: .warn} blank-slate humans. In criminal justice—as explored in [Diminished Responsibility?]({{ "/case-studies/law/theory/diminished-responsibility/" | relative_url }})—clinging to the *ought* of absolute free-will blameworthiness blinds the legal system to hard *is* facts about brain development, trauma, and neurobiology. Honesty never requires cruelty; denying reality never produces lasting fairness.
 
 _Refusing to look at uncomfortable biology doesn’t erase it—it just hands a monopoly on talking about it to demagogues._{: .subtle}
 
@@ -174,14 +174,15 @@ _Refusing to look at uncomfortable biology doesn’t erase it—it just hands a 
 
 Why does the appeal to nature feel so effortlessly convincing to the human [brain]({{ "/case-studies/who-we-are/brain/" | relative_url }})?
 
-Across [human history]({{ "/guide/human-history/" | relative_url }}), moral rules rarely stood on their own naked legs. In small pre-Transition [clans]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}), norms held together through mutual visibility and shared survival. Once the [Agricultural Transition]({{ "/guide/human-history/agricultural-transition/" | relative_url }}) scaled societies into anonymous cities and empires, rulers needed a higher authority that ordinary people couldn't bargain with or vote out. First came **divine decree** (*"the gods ordered it"*). As secular science eroded literal [dogma]({{ "/glossary/" | relative_url }}#dogma), **Nature** quietly stepped into the vacant throne (*"Mother Nature intended it"*, *"biology demands it"*, *"it’s unnatural"*).
+Across [human history]({{ "/guide/human-history/" | relative_url }}), moral rules rarely stood on their own naked legs. In small pre-Transition [clans]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}), norms held together through mutual visibility and shared survival. Once the [Agricultural Transition]({{ "/guide/human-history/agricultural-transition/" | relative_url }}) scaled societies into anonymous cities and empires, rulers needed a higher authority that ordinary people couldn't bargain with or vote out. First came **divine decree** (*"the gods ordered it"*). As secular science eroded literal [dogma]({{ "/glossary/" | relative_url }}#dogma), **Nature** quietly stepped into the vacant throne (*"Mother Nature intended it"*, *"biology demands it"*, *"it’s unnatural / abnormal"*).
 
-That emotional shortcut feels safe because it **offloads responsibility**. Declaring a rule *"natural"* spares us the scary, adult task of stating our actual values openly, arguing trade-offs honestly, and measuring real-world consequences when we guess wrong.
+That emotional shortcut feels safe because it **offloads responsibility**. Declaring a rule _"natural"_{: .bold} spares us the scary, adult task of stating our actual [values] openly, arguing *trade-offs* honestly, and measuring *real-world consequences* when we guess wrong.
 
 Crucially, science breaks that spell in both directions:
 
-- **Against bowing to nature:** Every triumph of sanitation, anaesthesia, glasses, vaccines, contraception, and structural engineering represents humans saying, *"Thank you for the starting materials, nature—we’ll take it from here."*
-- **Against fighting biology blind:** Every disaster of lonely housing estates, 24/7 artificial lighting, sleep starvation, ultra-processed food, and punitive ignorance of child attachment represents humans forgetting that our biological limits don't vanish just because a spreadsheet ignores them.
+- _Against bowing to nature:_{: .bullet} Every triumph of sanitation, anaesthesia, glasses, vaccines, contraception, and structural engineering represents humans saying, *"Thank you for the starting materials, nature—we’ll take it from here."*
+
+- _Against fighting biology blind:_{: .bullet} Every disaster of lonely housing estates, 24/7 artificial lighting, sleep starvation, ultra-processed food, and punitive ignorance of child attachment represents humans forgetting that _our evolved biology dosen't vanish just because a spreadsheet ignores them._{: .mark}
 
 ---
 
@@ -190,12 +191,15 @@ Crucially, science breaks that spell in both directions:
 Closing off this second guardrail leaves us with a crisp intellectual habit worth carrying into every single section of this site—from Health and Relationships to Law, Politics, and Society:
 
 1. **Catch the *Is → Ought* jump.** Whenever someone says *"natural,"* *"normal,"* *"traditional,"* or *"evolved"* to end a moral debate, ask: *What actual goal are you assuming—and what does the measured harm or benefit look like?*
+
 2. **Catch the *Ought → Is* jump.** Whenever you feel an urge to reject an empirical finding because it sounds harsh, unfair, or politically risky, pause: *Do I have better data, or am I just hoping reality agrees with my wishes?*
-3. **Never confuse explanation with excuse.** Tracing the evolutionary roots of tribalism, aggression, status anxiety, or sexual conflict explains *where the wiring came from*—never that we have to tolerate harm caused by it.
-4. **State the bridge premise out loud.** Anchor proposals cleanly in conscious, measurable goals—reducing avoidable suffering and advancing [human flourishing]({{ "/glossary/" | relative_url }}#human-flourishing)—then let hard evidence about human biology and physics tell us which designs succeed and which fail.
 
-When this site advocates aligning modern living with our evolved baseline, we are not worshipping cavemen or chasing a mythical Garden of Eden. We are doing the exact same thing a good engineer does when building a bridge: **respecting gravity without writing hymns to it**.
+3. **Never confuse explanation with excuse.** Tracing the evolutionary roots of tribalism, aggression, status anxiety, or sexual conflict explains *where the wiring came from*—never that we have to tolerate harm caused by it (or, conversely, the harm caused by the [repression]({{ "/glossary/" | relative_url }}#repression) of it).
 
-*Next—and last in this guardrail trio—we turn the sceptical lens straight back onto evolutionary science itself: separating rock-solid biological facts from untested, overconfident storytelling (*Facts vs. "Just-So Stories"*).*
+4. **State the bridge premise out loud.** Anchor proposals cleanly in conscious, measurable goals—*reducing* avoidable suffering and *advancing* [human flourishing]({{ "/glossary/" | relative_url }}#human-flourishing)—then let hard evidence about human biology and physics tell us which designs succeed and which fail.
+
+When this site advocates aligning modern living with our evolved baseline, we are not worshipping cavemen or chasing a mythical Garden of Eden. We are doing the exact same thing a good engineer does when building a bridge: *respecting gravity without writing hymns to it*.
+
+Next—and last in this guardrail trio—we turn the sceptical lens straight back onto evolutionary science itself: separating rock-solid biological facts from untested, overconfident storytelling (*Facts vs. "Just-So Stories"*).
 
 _Biology tells us what is true and what hurts; our conscious values decide what matters—and keeping those two straight is where honest thinking begins._{: .mark}

@@ -90,7 +90,7 @@ The religious wars teach us a set of crucial, timeless lessons about the [psycho
 
 - _Absolute Certainty is a Weapon:_{: .bullet} The *"virtuous-sounding notion"* of _Faith_{: .warn} is the psychological fuel for holy war. The unshakeable belief that you are on the side of God is *a licence to commit any atrocity* against those who are not.
 
-- _Dehumanisation is the First Step:_{: .bullet} Before you can kill other human beings in large numbers, you must first *stop seeing them as human*. _Labeling_{: .bold} them an *"infidel"* or a *"heretic"* is a powerful tool for achieving this.
+- _Dehumanisation is the First Step:_{: .bullet} Before you can kill other human beings in large numbers, you must first *stop seeing them as human*. _labelling_{: .bold} them an *"infidel"* or a *"heretic"* is a powerful tool for achieving this.
 
 - _Threat is Defined by Proximity, Not Difference:_{: .bullet} The viciousness of the Protestant-Catholic wars demonstrates a key principle of *intergroup conflict theory*. The most intense animosity is often reserved not for a distant, alien out-group, but for a nearby "heretical" or [deviant]({{ "/glossary/" | relative_url }}#deviant) in-group. A close rival who challenges the core identity of our tribe by being slightly different is often perceived as a greater existential threat than a complete stranger. They undermine our group's claim to be *the one true version*, making the conflict a brutal fight for _identity_{: .bold} and _social dominance_{: .bold}.
 

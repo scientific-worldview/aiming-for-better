@@ -84,7 +84,7 @@ Policing is *not abstract*. Its success and failure are _measurable_{: .cool}.
 
 - _Objective:_{: .bullet} Arrest rates, use-of-force incidents, court rulings, misconduct findings, and cases such as the murder of Sarah Everard by a serving officer _abusing_{: .warn} his authority.
 
-- _Intersubjective:_{: .bullet} Feelings of safety or threat, perceived fairness, community narratives, and *emotionally charged* [labels]({{ "/glossary/" | relative_url }}#labeling) like **“filth”**. These are not trivial — they signal legitimacy failure.
+- _Intersubjective:_{: .bullet} Feelings of safety or threat, perceived fairness, community narratives, and *emotionally charged* [labels]({{ "/glossary/" | relative_url }}#labelling) like **“filth”**. These are not trivial — they signal legitimacy failure.
 
 _When lived experience contradicts official narratives, authority collapses._{: .subtle}
 

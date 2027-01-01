@@ -107,7 +107,7 @@ A _Scientific Worldview_{: .neon} does not demand that everyone become a vegetar
 
 - _Reduce Overall Meat Consumption:_{: .bullet} The evidence is clear that the current level of meat consumption in the developed world is not sustainable. A rational approach involves treating meat as our ancestors did: as a valuable, but not necessarily daily, food source.
 
-- _Close the Empathy Gap:_{: .bullet} We must make the realities of our food system *visible*. Policies requiring transparent labeling and an end to the **"ag-gag"** [laws]({{ "/case-studies/law/theory/" | relative_url }}) that criminalise undercover investigations are essential. We cannot make rational choices as consumers if the truth is _deliberately hidden_{: .warn} from us.
+- _Close the Empathy Gap:_{: .bullet} We must make the realities of our food system *visible*. Policies requiring transparent labelling and an end to the **"ag-gag"** [laws]({{ "/case-studies/law/theory/" | relative_url }}) that criminalise undercover investigations are essential. We cannot make rational choices as consumers if the truth is _deliberately hidden_{: .warn} from us.
 
 _Our ancestral relationship with animals was built on a cycle of life, death, and respect. The modern system has replaced this with a linear production line of suffering and waste._{: .subtle} 
 
