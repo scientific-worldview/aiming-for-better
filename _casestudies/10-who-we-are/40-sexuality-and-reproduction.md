@@ -3,7 +3,8 @@ layout: page
 title: "Sexuality and Reproduction"
 nav_title: "Sexuality"
 subtitle: "The Ancient Wiring Behind Modern Desire and Connection"
-category: "Who We Are"
+category: "The Human Animal"
+subcategory: "Who We Are"
 opq: 0.9
 description: "Human sexuality evolved for the shared support of a clan. Discover why forcing our ancient desire and connection into the nuclear family creates friction."
 permalink: "/case-studies/who-we-are/sexuality-and-reproduction/"

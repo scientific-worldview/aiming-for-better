@@ -822,7 +822,7 @@ _Evolutionary History_{: .glossary #evolutionary-history}
 ---
 
 _Evolutionary Psychology_{: .glossary #evolutionary-psychology}
-: A [scientific approach]({{ "/guide/first-principles/scientific-method/" | relative_url }}) that explains [human behaviour]({{ "/guide/human-history/psychology/" | relative_url }}), emotions, and thoughts as [adaptations]({{ "/glossary/" | relative_url }}#adaptation) shaped by our ancestral past to solve problems of [survival]({{ "/glossary/" | relative_url }}#survival) and reproduction.
+: A branch of psychology that seeks to explain human psychological characteristics, including emotions, behaviours, motivations and cognitive abilities, in terms of their evolutionary origins. It proposes that many psychological traits developed through [natural selection]({{ "/glossary/" | relative_url }}#natural-selection) and sexual selection because _they helped our ancestors survive, reproduce and successfully navigate their social environments_{: .mark}. By examining the evolutionary pressures that *shaped* the human mind, evolutionary psychology attempts to explain *why* certain behavioural tendencies are *widespread* across human populations. However, evolutionary explanations can be difficult to establish conclusively, and proposed [adaptations]({{ "/glossary/" | relative_url }}#adaptation) should be distinguished from speculative explanations of why particular behaviours exist.
 
 ---
 
@@ -1755,6 +1755,9 @@ _Status_{: .glossary #status}
 
 _Status Quo_{: .glossary #status-quo}
 : The _existing state of affairs, especially regarding social, cultural, or political issues_{: .mark}.
+
+_Stereotype_{: .glossary #stereotype}
+: A widely held, simplified and generalised belief about a particular group of often people, usually based on characteristics such as their nationality, ethnicity, gender, age, sexual orientation, occupation or social background and so forth. Stereotypes attribute particular characteristics, behaviours or abilities to individuals on the _assumption_{: .warn} that they share the qualities of the group to which they "belong". Although stereotypes may *sometimes* originate from observed patterns or statistical generalisations, they **overlook** individual _variation_{: .cool} and can lead to inaccurate assumptions, prejudice and discrimination.
 
 _Stigma_{: .glossary #stigma}
 : A [socially constructed]({{ "/glossary/" | relative_url }}#social-construction) **mark of disgrace** or **severe disapproval** attached to individuals or groups who _deviate_{: .bold} from *culturally enforced* [norms]({{ "/case-studies/society/sociology/norms/" | relative_url }}). Stigma operates as a powerful mechanism of [peer pressure]({{ "/glossary/" | relative_url }}#peer-pressure) and [top-down control]({{ "/case-studies/mismatches/top-down-control/" | relative_url }}), [weaponised]({{ "/glossary/" | relative_url }}#weaponise) to maintain tribal [conformity]({{ "/glossary/" | relative_url }}#conformity) and punish those who exhibit [natural]({{ "/guide/human-history/natural-vs-normal/" | relative_url }}) _biological variation_{: .cool} or [independent thought]({{ "/guide/thinking-for-yourself/" | relative_url }}).

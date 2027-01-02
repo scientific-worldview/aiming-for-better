@@ -2,7 +2,7 @@
 layout: page
 title: 'Facts vs. "Just-So Stories"'
 subtitle: "Separating Hard Evolutionary Biology from Overconfident Storytelling"
-category: Who We Are
+category: "The Human Animal"
 subcategory: "Evolutionary Guardrails"
 opq: 0.9
 description: "Evolutionary science gives us rock-solid insights into human sleep, attachment, physiology, and stress—yet pop-culture 'evolutionary psychology' also churns out glossy, untestable bedtime stories. This guardrail separates empirically tested biology from speculation, showing how to tell hard facts, adaptive hypotheses, by-products, and 'Just-So Stories' apart."
@@ -146,33 +146,33 @@ An [evidence]({{ "/guide/first-principles/evidence/" | relative_url }})-first au
 
 Compare how differently concrete claims stack up under scrutiny:
 
-- **Rock-solid (Tier 1) — Lactose persistence:** Nobody just told a story about ancient milk drinkers. Geneticists pinpointed specific DNA mutations keeping the lactase enzyme switched on into adulthood, confirmed they rose rapidly via **convergent selection** independently in pastoralist regions of Europe and Africa following the spread of dairying, and cross-checked the timeline against ancient DNA and pottery residue analysis. Multiple independent disciplines lock together.
+- **Rock-solid (Tier 1) — Lactose persistence:** Nobody just told a story about ancient milk drinkers. Geneticists pinpointed specific DNA mutations keeping the lactase enzyme switched on into adulthood, confirmed they rose rapidly via _convergent selection_{: .bold} independently in pastoralist regions of Europe and Africa following the spread of dairying, and cross-checked the timeline against ancient DNA and pottery residue analysis. *Multiple independent disciplines lock together*.
 
 - **Strongly supported, yet still nuanced (Tier 2) — Childhood familiarity & incest avoidance (the Westermarck effect):** Children raised tightly together during early years overwhelmingly develop strong sexual aversion toward one another as adults—observed across biological siblings, unrelated children raised together in communal settings, and traditional *sim-pua* adoptive marriages. Even here, scientists debate edge cases and developmental windows; the pattern is robust *without* being absolute destiny.
 
-- **Active scientific debate (Tier 3) — Why does clinical depression exist?** Some theorists propose depression is a dedicated *adaptation* (e.g., forcing analytical rumination during complex social dilemmas, or signalling need for help); others argue it is largely a **dysregulated alarm / modern mismatch**—an ancestral low-mood "stop wasting energy" switch stuck permanently *on*. Honest science labels this **unsettled**, not settled fact.
+- **Active scientific debate (Tier 3) — Why does clinical depression exist?** Some theorists propose depression is a dedicated [adaptation]({{ "/glossary/" | relative_url }}#adaptation) (e.g., forcing analytical rumination during complex social dilemmas, or signalling need for help); others argue it is largely a *dysregulated alarm / modern mismatch*—an ancestral low-mood "stop wasting energy" switch stuck permanently *on*. Honest science labels this _unsettled_{: .bold}, not settled fact.
 
-- **Textbook Just-So Story (Tier 4) — "Women evolved to prefer pink because they gathered red berries":** A prime example of pop-media overreach. Small modern preference studies (influenced heavily by recent 20th-century colour marketing—blue for boys and pink for girls only flipped widely in Western fashion during the last century!) routinely get inflated into grand Stone Age stories. No archaeological, primate, or cross-cultural proof verifies *"berry-picking pink wiring"*—yet the headline races round the world because it flatters stereotypes.
+- **Textbook Just-So Story (Tier 4) — "Women evolved to prefer pink because they gathered red berries":** A prime example of _pop-media_{: .warn} overreach. Small modern preference studies (influenced heavily by recent 20th-century colour marketing—blue for boys and pink for girls only flipped widely in Western fashion during the last century!) routinely get inflated into grand Stone Age stories. No archaeological, primate, or cross-cultural proof verifies *"berry-picking pink wiring"*—yet the headline races round the world because it flatters [stereotypes]({{ "/glossary/" | relative_url }}#stereotype).
 
-- **Hidden trap — Confusing post-Transition history with Pleistocene biology:** Traits shaped over the last few hundred or few thousand years—nuclear-family isolation, 9-to-5 schedules, lifelong schooling, rigid monogamous property inheritance—are routinely misread as ancient instincts simply because they feel familiar to us today.
+- **Hidden trap — Confusing post-Transition history with Pleistocene biology:** Traits shaped over the last few hundred or few thousand years—nuclear-family isolation, 9-to-5 schedules, lifelong schooling, rigid monogamous property inheritance—_are routinely misread as ancient instincts simply because they feel familiar to us today_{: .mark}.
 
 ---
 
 ### Step 3: Identify the Objective Consequences – The Damage of Sloppy Storytelling
 
-When evolutionary claims skip strict testing, the fallout hurts honest science and public policy alike:
+When evolutionary claims _skip_{: .warn} [strict testing]({{ "/guide/First-Principles/testability" | relative_url }}), the fallout _hurts_{: .warn} _honest science_{: .cool} and [public policy]({{ "/case-studies/politics/bureaucratic-machine/policymaking/" | relative_url }}) alike:
 
 #### 1. Guilt by Association (Credibility Collapse)
 
-Every time a newspaper blasts a laughable headline like *"Evolution explains why shoppers love Tuesday discounts,"* sceptics understandably roll their eyes—and dismiss *legitimate* evolutionary insights right alongside it. Sloppy pop evo-psych hands critics an easy target to smear rock-solid findings on circadian disruption, chronic stress, developmental attachment, and cognitive biases.
+Every time a newspaper blasts a laughable headline like *"Evolution explains why shoppers love Tuesday discounts"*, sceptics understandably roll their eyes—_and dismiss_{: .mark} _legitimate_{: .cool} _evolutionary insights right alongside it_{: .mark}. Sloppy pop evo-psych hands critics an easy target to smear rock-solid findings on circadian disruption, chronic stress, developmental attachment, and cognitive biases.
 
 #### 2. Laundering Cultural Stereotypes as "Hardwired"
 
-Calling transient modern norms (gendered consumer tastes, rigid office roles, nuclear-household parenting, wealth hoarding) *"ancient biology"* grants cheap scientific prestige to the [status quo]({{ "/glossary/" | relative_url }}#status-quo)—closing off questions about how much human behaviour shifts smoothly once you change the environment.
+Calling *transient* modern [norms]({{ "/case-studies/society/sociology/norms/" | relative_url }}) (gendered consumer tastes, rigid office roles, nuclear-household parenting, wealth hoarding) *"ancient biology"* grants cheap scientific prestige to the [status quo]({{ "/glossary/" | relative_url }}#status-quo)—closing off questions about how much human behaviour shifts smoothly once you **change the environment**.
 
 #### 3. Designing Around Imaginary Stone Age Humans
 
-Over-confident evolutionary guesses distort medicine, education, and wellness trends—pushing extreme "caveman" diets, ignoring genuine human flexibility (we are omnivorous, culturally adaptable generalists who survived ice ages *and* deserts!), or dismissing tested therapies because an influencer invented a clever ancestral anecdote.
+**Over-confident evolutionary guesses** distort medicine, education, and wellness trends—pushing extreme "caveman" diets, ignoring genuine human flexibility (we are omnivorous, culturally adaptable generalists who survived ice ages *and* deserts!), or dismissing tested therapies because an influencer invented a clever ancestral anecdote.
 
 #### 4. Fueling the Blank-Slate Over-Correction
 
@@ -184,23 +184,25 @@ _Bad evolutionary psychology doesn’t just get one fact wrong—it poisons the 
 
 ### Step 4: Reflect on Human History – Why Humans Crave Neat Origin Stories
 
-Notice the irony: **our love of Just-So Stories sits right inside the cognitive biases we already know exist.**
+Notice the irony: our love of _Just-So Stories_{: .bold} sits right inside the [cognitive biases]({{ "/guide/thinking-for-yourself/biases/" | relative_url }}) we already know exist.
 
-Across [human history]({{ "/guide/human-history/" | relative_url }}), humans have shown a relentless appetite for **purposeful explanations**—psychologists call it *promiscuous teleology*. Look at clouds and kids ask *"what are they for?"*; look at a river and myths explain which angry god carved it. As science replaced mythical creation tales, evolution became our most respected origin framework. Almost immediately, the exact same storytelling habit crept back in: swapping *"God designed X for Y"* with *"Evolution designed X for Y."*
+Across [human history]({{ "/guide/human-history/" | relative_url }}), humans have shown a relentless appetite for *purposeful explanations*—psychologists call it _promiscuous teleology_{: .bold}. Look at clouds and kids ask *"what are they for?"*; look at a river and myths explain which angry god carved it. As science replaced mythical creation tales, evolution became our most respected origin framework. Almost immediately, the exact same storytelling habit crept back in: swapping *"God designed X for Y"* with *"Evolution designed X for Y."*
 
-Adding to that pull are three classic mental shortcuts:
+Adding to that pull are three classic [mental shortcuts]({{ "/glossary/" | relative_url }}#heuristics) (Heuristics):
 
-- **Hindsight bias:** Once you already see a trait, inventing a story for why it "obviously" helped ancestors feels effortless—even though you could just as easily have invented the opposite story if the trait looked reversed.
-- **Narrative fluency:** Our brains mistake a smooth, visual, memorable story (hunters, fires, rivals, berries) for rigorous statistical proof.
-- **Confirmation bias:** It feels deeply gratifying to discover a "scientific" story confirming what your political tribe or social circle already suspected.
+- _Hindsight bias:_{: .bullet} Once you already see a trait, inventing a story for why it "obviously" helped ancestors feels effortless—even though you could just as easily have invented the opposite story if the trait looked reversed.
 
-Rigorous science exists specifically to interrupt that habit—forcing us to ask, *"What competing explanation—by-product, cultural habit, chance, or modern mismatch—could produce the exact same observation? And what measurement would actually separate them?"*
+- _Narrative fluency:_{: .bullet} Our brains mistake a smooth, visual, memorable story (hunters, fires, rivals, berries) for rigorous statistical proof.
+
+- _Confirmation bias:_{: .bullet} It feels deeply gratifying to discover a "scientific" story confirming what your political tribe or social circle already suspected.
+
+Rigorous science exists specifically to *interrupt that habit*—forcing us to ask, _"What competing explanation—by-product, cultural habit, chance, or modern mismatch—could produce the exact same observation? And what measurement would actually separate them?"_{: .mark}
 
 ---
 
 ## Conclusion: Five Questions to Audit Any Evolutionary Claim
 
-Before accepting *any* claim beginning with *"Humans evolved to..."*—whether from a podcast, a newspaper, a textbook, or **this very site**—run it through five quick reality checks:
+Before accepting *any* claim beginning with *"Humans evolved to..."*—whether from a podcast, a newspaper, a textbook, or *this very site*—run it through five quick reality checks:
 
 1. **Could it just be a by-product, constraint, or recent cultural habit?** Never assume *adaptation* by default when chance, spandrels, exaptation, or post-[Transition]({{ "/guide/human-history/agricultural-transition/" | relative_url }}) culture explain it more simply.
 2. **Which of Tinbergen’s four questions is actually being answered?** Knowing *how* a brain circuit fires today (mechanism) or *when* it shows up in toddlers (development) does not automatically prove *why* it evolved (adaptive function).
@@ -210,12 +212,14 @@ Before accepting *any* claim beginning with *"Humans evolved to..."*—whether f
 
 ### Closing the Three-Part Guardrail Trio
 
-Stepping back, our three closing pages in *The Human Animal* form one interlocking toolkit for reading the rest of this site—and navigating reality honestly:
+Stepping back, our three closing pages in *The Human Animal* (Who We Are series) form one _interlocking toolkit_{: .cool} for reading the rest of this site—and navigating reality honestly:
 
-- **[Fitness ≠ Happiness, Truth, or Longevity]({{ "/case-studies/who-we-are/fitness-not-flourishing/" | relative_url }}):** Remember *what* natural selection optimised—blind gene propagation, never comfort, objectivity, or immortality.
-- **[The "Appeal to Nature" Trap]({{ "/case-studies/who-we-are/appeal-to-nature/" | relative_url }}):** Keep *is* separate from *ought*—never use nature as a moral command, and never deny uncomfortable facts because you wish they were kinder.
-- **Facts vs. "Just-So Stories":** Demand real tests, multiple lines of evidence, and open uncertainty—never swap one set of flattering myths for another wrapped in Darwinian language.
+-[Fitness ≠ Happiness, Truth, or Longevity]({{ "/case-studies/who-we-are/fitness-not-flourishing/" | relative_url }}): Remember *what* natural selection optimised—blind gene propagation, never comfort, objectivity, or immortality.
 
-With those three guardrails bolted firmly in place, we can respect our deep evolutionary story *without* romanticising it, worshipping it, or inventing fairy tales about it.
+- [The "Appeal to Nature" Trap]({{ "/case-studies/who-we-are/appeal-to-nature/" | relative_url }}): Keep *is* separate from *ought*—never use nature as a moral command, and never deny uncomfortable facts because you wish they were kinder.
+
+- _Facts vs. "Just-So Stories":_{: .bullet} Demand real tests, multiple lines of evidence, and open uncertainty—never swap one set of flattering myths for another wrapped in Darwinian language.
+
+_With those three guardrails bolted firmly in place, we can respect our deep evolutionary story *without* romanticising it, worshipping it, or inventing fairy tales about it_{: .subtle}.
 
 _Good science doesn’t stop being sceptical when the story agrees with us—that is the exact moment real scepticism starts._{: .mark}

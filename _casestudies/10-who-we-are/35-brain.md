@@ -2,7 +2,8 @@
 layout: page
 title: "The Brain"
 subtitle: "The Biological Engine Behind Our Thoughts, Feelings, and Connections"
-category: "Who We Are"
+category: "The Human Animal"
+subcategory: "Who We Are"
 opq: 0.9
 description: "The human brain is not a rational computer; it is a primal survival engine. Discover how our ancient neural wiring struggles with modern life."
 permalink: "/case-studies/who-we-are/brain/"

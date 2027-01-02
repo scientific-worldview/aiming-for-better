@@ -2,7 +2,8 @@
 layout: page
 title: "The Primate Blueprint"
 subtitle: "The Ancient Roots of Our Social Lives"
-category: "Who We Are"
+category: "The Human Animal"
+subcategory: "Who We Are"
 opq: 0.9
 description: "We are primates first. Learn why modern society fails when it ignores the deep biological realities that actually drive human behaviour."
 permalink: "/case-studies/who-we-are/primate-blueprint/"

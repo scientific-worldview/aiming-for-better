@@ -2,7 +2,8 @@
 layout: page
 title: "Mammalian Care Blueprint"
 subtitle: "The Deep Biological Imperatives of Nurturing, Bonding, and Joy"
-category: "Who We Are"
+category: "The Human Animal"
+subcategory: "Who We Are"
 opq: 0.9
 description: "Our need for love, touch, and play is hardwired into our mammalian brain. Explore how modern family structures often leave these deep cravings unmet."
 permalink: "/case-studies/who-we-are/mammalian-care-blueprint/"

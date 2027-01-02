@@ -2,7 +2,7 @@
 layout: page
 title: 'The "Appeal to Nature" Trap'
 subtitle: "Why 'Natural' Never Automatically Means 'Good'—And 'Good' Never Dictates What Exists"
-category: Who We Are
+category: "The Human Animal"
 subcategory: "Evolutionary Guardrails"
 opq: 0.9
 description: "From wellness marketing to Social Darwinism and rigid tradition, people routinely smuggle moral claims out of raw biology. This guardrail unpacks Hume’s is–ought gap, Moore’s naturalistic fallacy, the mirror-image moralistic fallacy, and why an evidence-based worldview uses biology as a map—never as a moral command."

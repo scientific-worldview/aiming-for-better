@@ -3,7 +3,6 @@ layout: page
 title: "Whose Rules?"
 subtitle: "Redesigning Legal Frameworks Through Scientific Scrutiny and Flourishing"
 category: "Law & Justice"
-subcategory: "Theory"
 opq: 0.9
 description: "Laws are human tools, not sacred truths. Explore an evidence-based overhaul of our legal systems designed to replace tradition with objective facts."
 permalink: "/case-studies/law/theory/"

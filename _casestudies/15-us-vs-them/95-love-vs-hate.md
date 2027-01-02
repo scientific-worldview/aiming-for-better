@@ -11,15 +11,15 @@ tags: [Tribalism, Psychology, Biases, Cooperation, Conflict, De-escalation, Evid
 
 ### Overview: Belonging Isn't the Bug—Hostility Is
 
-Across *Us vs. Them*—from *Myth vs. Myth* and *Religion vs. Religion* through *Nation vs. Nation*, *Mob vs. Minority*, *Totalitarian Twins*, *Left vs. Right*, and *Race vs. Race*—we have watched the same primate wiring scale up into persecution, war, and genocide.
+Across the "In-Group and Out-Group" (*Us vs. Them*) series we have watched the same primate wiring scale up into persecution, war, and genocide.
 
-That relentless catalogue invites a sharp, fair objection from any thoughtful reader: *"Wait—are you claiming every group boundary is toxic? Without 'us', how do families, local communities, mutual-aid networks, or [clans]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}) function at all?"*
+That relentless catalogue invites a sharp, fair objection from any thoughtful reader: "Wait—are you claiming every group boundary is 'toxic'? Without 'us', how do families, local communities, mutual-aid networks, or [clans]({{ "/case-studies/society/social-structures/the-clan/" | relative_url }}) function at all?"
 
-They can't. **Group belonging is not a design flaw to be erased.** Human survival and happiness depend deeply on loyalty, mutual insurance, shared norms, and knowing who has your back. What wrecks societies is not **in-group love** (caring for and cooperating with your own). It is **out-group hate** (defining outsiders as inferior, threatening, or sub-human—and treating hostility toward them as a virtue).
+They can't. _Group belonging is not a design flaw to be erased._{: .mark} Human survival and happiness depend deeply on loyalty, mutual insurance, shared norms, and knowing who has your back. What wrecks societies is not _in-group love_{: .cool} (caring for and cooperating with your own). It is _out-group hate_{: .warn} (defining outsiders as inferior, threatening, or sub-human—and treating hostility toward them as a virtue).
 
 ![Us Without an Enemy]({{ "/assets/images/casestudies/us-vs-them/us-without-an-enemy.webp" | relative_url }})
 
-Just as important, this page carries a second guardrail—aimed straight at *us*. Anyone reading an evidence-based site critiquing religion, dogma, and partisan tribalism faces an immediate psychological trap: quietly replacing *"Believer vs. Heretic"* with **"Rational Us vs. Brainwashed Them."** Call it **the "Enlightened Tribe."**
+Just as important, this page carries a second guardrail—aimed straight at *us*. Anyone reading an evidence-based site critiquing religion, dogma, and partisan tribalism faces an immediate psychological trap: quietly replacing *"Believer vs. Heretic"* with *"Rational Us vs. Brainwashed Them."* Let's Call it **the "Enlightened Tribe"**.
 
 You can hold accurate scientific conclusions and *still* run the exact same dominance, status-policing, and mockery instincts as every tribe before you.
 

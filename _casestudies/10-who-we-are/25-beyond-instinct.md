@@ -2,7 +2,8 @@
 layout: page
 title: "Beyond Instinct"
 subtitle: "Our Unique Human Factors"
-category: "Who We Are"
+category: "The Human Animal"
+subcategory: "Who We Are"
 opq: 0.9
 description: "Human innovation and cumulative culture have rapidly outpaced our paleolithic biology. Learn why we cannot simply invent or suppress our way out of nature."
 permalink: "/case-studies/who-we-are/beyond-instinct/"

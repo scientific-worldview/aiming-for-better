@@ -2,7 +2,8 @@
 layout: page
 title: "Nature and Nurture"
 subtitle: 'How Our Genes and Environment Dance Together'
-category: "Who We Are"
+category: "The Human Animal"
+subcategory: "Who We Are"
 opq: 0.9
 description: "Our DNA evolved to express itself within the safety of a close-knit clan. Explore how modern environments alter our biology through epigenetics."
 permalink: "/case-studies/who-we-are/genetics/"

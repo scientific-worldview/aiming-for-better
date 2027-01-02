@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "The Human Animal"
+title: "Beyond the Bubble"
 subtitle: "Our Deep Evolutionary Story"
-category: "Who We Are"
+category: "The Human Animal"
 opq: 0.9
 description: "Modern society fundamentally fails to meet our biological need for community. Learn why returning to our ancestral blueprint helps diagnose this alienation."
 tags: [Biology, Culture, Survival, Environment, Mismatches, Connection, Empathy, Evidence, Evolution, Innate, Play, Power]

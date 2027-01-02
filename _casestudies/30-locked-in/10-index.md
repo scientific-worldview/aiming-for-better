@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lock-Ins2"
+title: "Lock-Ins"
 subtitle: "Why Bad Ideas Don't Die"
 category: "Locked In"
 description: "Many stubborn systems start as genuinely useful solutions—until force, dogma, social silence, ordinary assets, bureaucratic inertia, or poured concrete freeze them in place. Explore how bad lock-ins operate and how to tell them apart from healthy stability."
